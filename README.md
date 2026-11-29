@@ -1,5 +1,20 @@
 # LeaveDesk — Employee Leave Management
 
+## SQE final project (team tests)
+
+This repository is a fork of [Vardhan32/leave-management-system](https://github.com/Vardhan32/leave-management-system)
+(MIT) used for the SE3002 Software Quality Engineering final project. Baseline commit:
+`b002faa4b46ba2090489c200c61787551591c70d` (tag `baseline`). All team tests are under
+`tests/team/`; the test documents are under `docs/` and `docs/team/`.
+
+| Start here | |
+| --- | --- |
+| Scope, workflows, requirements, setup and reset commands | `docs/team/scope.md` |
+| Test plan, environment and tool versions, exit criteria | `docs/team/test_plan.md` |
+| Risk register, traceability, defects | `docs/team/risk_register.md`, `docs/team/traceability.md`, `docs/team/defects.md` |
+| Completion report and release decision | `docs/team/completion_report.md` |
+| CI pipeline | `.github/workflows/ci.yml`, `docs/ci_pipeline.md` |
+
 [![CI](https://github.com/Vardhan32/leave-management-system/actions/workflows/ci.yml/badge.svg)](https://github.com/Vardhan32/leave-management-system/actions/workflows/ci.yml)
 
 LeaveDesk is a full-stack leave management app for a small team. Employees can

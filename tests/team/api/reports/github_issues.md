@@ -3,8 +3,8 @@
 One issue per weakness in `endpoint_weaknesses.md`. Labels are
 `severity:*`, `priority:*`, `category:*`. WK-01 to WK-06 are confirmed by a
 strict `xfail` test (all six reported XFAIL, no XPASS). WK-07 to WK-12 are
-observations from the source review or the generated cases. Fill in the
-`Risk` line once the risk register exists. Baseline commit:
+observations from the source review or the generated cases. Risk ids refer to
+`docs/team/risk_register.md`. Baseline commit:
 `b002faa4b46ba2090489c200c61787551591c70d`.
 
 Re-run any confirmed one with
@@ -19,7 +19,7 @@ Re-run any confirmed one with
 - Actual: 200, and three `LeaveBalance` rows for 1900 are created.
 - Evidence: `test_wk01_balance_year_out_of_range_is_rejected`
 - Suggested fix: validate `year`; return zeros for a year with no rows without inserting.
-- Risk: R-?
+- Risk: R-11
 
 ## WK-02 Fractional leave_type_id is truncated
 - Labels: `severity:minor`, `priority:low`, `category:input-validation`
@@ -28,7 +28,7 @@ Re-run any confirmed one with
 - Actual: the value is converted by `int()` to 1 and the request is accepted.
 - Evidence: `test_wk02_fractional_leave_type_id_is_rejected`; generated case `leave_type_id.EP.numeric string` (a string `"2"` is also accepted).
 - Suggested fix: in `Validator.integer`, accept only real integers (not bool) or digit strings.
-- Risk: R-?
+- Risk: R-11
 
 ## WK-03 Search treats % and _ as wildcards
 - Labels: `severity:minor`, `priority:low`, `category:search-correctness`
@@ -37,7 +37,7 @@ Re-run any confirmed one with
 - Actual: every request the caller can see.
 - Evidence: `test_wk03_search_treats_percent_literally`
 - Suggested fix: escape `%`, `_`, `\` in `q` and pass `escape="\\"` to `ilike`.
-- Risk: R-?
+- Risk: R-05
 
 ## WK-04 Pending request that starts today cannot be cancelled
 - Labels: `severity:major`, `priority:medium`, `category:state-change` (BR3)
@@ -46,7 +46,7 @@ Re-run any confirmed one with
 - Actual: cancel refuses any request with `start_date <= today`.
 - Evidence: `test_wk04_pending_request_starting_today_can_be_cancelled`
 - Suggested fix: allow cancelling pending requests regardless of date, or refuse creating requests that start today. The group agrees which.
-- Risk: R-?
+- Risk: R-02
 
 ## WK-05 Admin filters department + q together fail
 - Labels: `severity:major`, `priority:medium`, `category:admin-workflow`
@@ -55,7 +55,7 @@ Re-run any confirmed one with
 - Actual: `users` is joined twice, which raises a database error (500).
 - Evidence: `test_wk05_admin_can_combine_department_and_search`
 - Suggested fix: join `User` once when either filter needs it.
-- Risk: R-?
+- Risk: R-05
 
 ## WK-06 Stale pending request can be approved
 - Labels: `severity:minor`, `priority:low`, `category:state-change` (BR2/BR3)
@@ -64,7 +64,7 @@ Re-run any confirmed one with
 - Actual: approved and charged to the balance.
 - Evidence: `test_wk06_stale_pending_request_cannot_be_approved`
 - Suggested fix: refuse approval with 409 when `start_date < today`.
-- Risk: R-?
+- Risk: R-07
 
 ## WK-07 Login password type gives inconsistent errors
 - Labels: `severity:trivial`, `priority:low`, `category:error-contract`
@@ -81,7 +81,7 @@ Re-run any confirmed one with
 - Actual: 200 until the token expires (12 h); `/api/auth/me` and the leave endpoints do reject it.
 - Evidence: not automated; `test_token_of_deactivated_user_is_401` covers the endpoints that do check.
 - Suggested fix: check the active flag in one shared place (a `before_request` or a JWT user-lookup callback).
-- Risk: R-?
+- Risk: R-06
 
 ## WK-09 Validation runs before record lookup on review
 - Labels: `severity:trivial`, `priority:low`, `category:error-contract`
@@ -97,7 +97,7 @@ Re-run any confirmed one with
 - Actual (predicted): both can pass the Python-only check and create duplicates. Sequential repeats are refused.
 - Evidence: not confirmed; candidate for the Area 3 recovery or k6 test.
 - Suggested fix: database-level constraint or lock the user's rows during submission.
-- Risk: R-?
+- Risk: R-04
 
 ## WK-11 Pending requests do not reserve days
 - Labels: `severity:minor`, `priority:low`, `category:business-rule` (BR1)
@@ -110,3 +110,14 @@ Re-run any confirmed one with
 - Labels: `severity:trivial`, `priority:low`, `category:error-contract`
 - Observed: `page=0` becomes 1 and `per_page=51` becomes 50, with no error. Documented behaviour, listed for completeness. Probably close without a fix.
 - Evidence: generated BVA cases with `expected_echo`.
+
+---
+
+## WK-13 "Unassigned" department tab in the team directory shows nobody
+- Labels: `severity:minor`, `priority:low`, `category:usability`
+- Steps: register an employee without a department (`POST /api/auth/register` with no `department`); sign in as admin; open `/team`; select the "Unassigned" tab.
+- Expected: the new employee is listed (assumption AS-6).
+- Actual: `GET /api/team` lists the department as "Unassigned" (`employee.department or "Unassigned"` in `api/dashboard.py`), but `TeamPage.jsx` filters with `employee.department === department`, and the employee's department is `null`, so the tab shows nobody.
+- Evidence: `UC-05-E3` (expected failure, `WK13_FIXED=1` to check a fix).
+- Suggested fix: compare with `(employee.department || "Unassigned")` in the filter, or return the label from the API for each employee.
+- Risk: R-12
