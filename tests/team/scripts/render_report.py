@@ -68,7 +68,7 @@ figure { margin: 0; page-break-inside: avoid; }
 figcaption { display: none; }
 a { color: #000; text-decoration: none; }
 .source { font-size: 9pt; color: #333; font-style: italic; text-align: left; }
-.mk { position: absolute; font-size: 1px; color: #fff; line-height: 0; }
+.mk { font-size: 1px; color: #fff; }
 blockquote { margin: 0.4em 0 0.6em 1.2em; font-style: italic; }
 """
 
