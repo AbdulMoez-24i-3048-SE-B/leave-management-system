@@ -1,20 +1,18 @@
 """Assembles the final report (docs/report/report.md) from the documents in the repository.
 
-The PDF is made from this file with pandoc and headless Chrome, from docs/report/:
+The PDF (title page, contents, list of illustrations, numbered chapters, page
+numbers) is made from this file by render_report.py:
 
     python tests/team/scripts/make_report_figures.py
     python tests/team/scripts/build_report.py
-    cd docs/report
-    pandoc report.md -s --toc --toc-depth=2 --embed-resources --resource-path=. -c report.css -o report.html
-    chrome --headless --no-pdf-header-footer --print-to-pdf=report.pdf report.html
+    python tests/team/scripts/render_report.py
 
 Every chapter is an existing document; this script only puts them in order, adds a
-title page and an evidence index, and moves each document's headings one level down
+group page and an evidence index, and moves each document's headings one level down
 so that they sit under the chapter heading.
 """
 import re
 import subprocess
-from datetime import date
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[3]
@@ -23,10 +21,10 @@ REPO_URL = "https://github.com/AbdulMoez-24i-3048-SE-B/leave-management-system"
 
 MEMBERS = [
     ("Abdul Moez", "24I-3048", "Area 2: API testing and data generation; use cases UC-06, UC-07; shared documents"),
-    ("Shahzad", "24I-3090", "Area 1: static analysis, white-box, mutation, CI; use cases UC-04, UC-05"),
+    ("Shahzad Ahmad", "24I-3090", "Area 1: static analysis, white-box, mutation, CI; use cases UC-04, UC-05"),
     ("Ibrahim Ahmed", "24I-3093", "Area 3: use cases UC-01..UC-03, usability, accessibility, security, performance"),
 ]
-SECTION = "B"
+SECTION = "BSE-5B"
 
 CHAPTERS = [
     ("System and scope", ["docs/team/scope.md"]),
@@ -101,13 +99,11 @@ def git(*args: str) -> str:
 def main():
     head = git("rev-parse", "--short", "HEAD") or "unknown"
     parts = [
-        "---",
-        'title: "Software Quality Engineering Final Project"',
-        'subtitle: "Automated testing of LeaveDesk, an open-source leave management MIS"',
-        f'date: "{date.today():%d %B %Y}"',
-        "---",
+        "# Project and group",
         "",
-        "| | |",
+        "## Repository",
+        "",
+        "| Item | Value |",
         "| --- | --- |",
         "| Course | SE3002 Software Quality Engineering, Fall 2026 |",
         f"| Section | {SECTION} |",
@@ -116,7 +112,7 @@ def main():
         "| Baseline commit | `b002faa4b46ba2090489c200c61787551591c70d` (tag `baseline`) |",
         f"| Report built from | commit `{head}` |",
         "",
-        "## Group and area ownership",
+        "## Area ownership",
         "",
         "| Member | Roll number | Owns |",
         "| --- | --- | --- |",
@@ -124,8 +120,8 @@ def main():
     parts += [f"| {n} | {r} | {a} |" for n, r, a in MEMBERS]
     parts += ["", "Test management documents are shared by all three members.", ""]
 
-    for number, (title, files) in enumerate(CHAPTERS, start=1):
-        parts += ["", f"# {number}. {title}", ""]
+    for title, files in CHAPTERS:
+        parts += ["", f"# {title}", ""]
         for name in files:
             if name.startswith("@code:"):
                 path = ROOT / name[len("@code:"):]
@@ -135,7 +131,7 @@ def main():
             path = ROOT / name
             parts += [f"*Source: `{name}`*", "", demote(path.read_text(encoding="utf-8")), ""]
 
-    parts += ["", f"# {len(CHAPTERS) + 1}. Evidence", "", "## Evidence index", "",
+    parts += ["", "# Evidence", "", "## Evidence index", "",
               "| Evidence | Location |", "| --- | --- |"]
     parts += [f"| {label} | `{where}` |" if not where.startswith("http") else f"| {label} | <{where}> |"
               for label, where in EVIDENCE_LINKS]

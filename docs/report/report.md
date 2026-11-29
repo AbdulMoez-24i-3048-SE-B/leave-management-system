@@ -1,30 +1,28 @@
----
-title: "Software Quality Engineering Final Project"
-subtitle: "Automated testing of LeaveDesk, an open-source leave management MIS"
-date: "29 November 2026"
----
+# Project and group
 
-| | |
+## Repository
+
+| Item | Value |
 | --- | --- |
 | Course | SE3002 Software Quality Engineering, Fall 2026 |
-| Section | B |
+| Section | BSE-5B |
 | Repository | <https://github.com/AbdulMoez-24i-3048-SE-B/leave-management-system> |
 | Upstream | <https://github.com/Vardhan32/leave-management-system> (MIT) |
 | Baseline commit | `b002faa4b46ba2090489c200c61787551591c70d` (tag `baseline`) |
-| Report built from | commit `21b9635` |
+| Report built from | commit `c648ce7` |
 
-## Group and area ownership
+## Area ownership
 
 | Member | Roll number | Owns |
 | --- | --- | --- |
 | Abdul Moez | 24I-3048 | Area 2: API testing and data generation; use cases UC-06, UC-07; shared documents |
-| Shahzad | 24I-3090 | Area 1: static analysis, white-box, mutation, CI; use cases UC-04, UC-05 |
+| Shahzad Ahmad | 24I-3090 | Area 1: static analysis, white-box, mutation, CI; use cases UC-04, UC-05 |
 | Ibrahim Ahmed | 24I-3093 | Area 3: use cases UC-01..UC-03, usability, accessibility, security, performance |
 
 Test management documents are shared by all three members.
 
 
-# 1. System and scope
+# System and scope
 
 *Source: `docs/team/scope.md`*
 
@@ -151,7 +149,7 @@ before each recorded run. Seed dates are relative to the day it is run.
 | Test management (shared) | all three; drafted by Moez | this folder |
 
 
-# 2. Test plan
+# Test plan
 
 *Source: `docs/team/test_plan.md`*
 
@@ -277,7 +275,7 @@ Project risks R-13..R-16 in `docs/team/risk_register.md`.
 | 29 Nov | 1.1: written up as one document; use cases raised to seven (UC-06, UC-07 added for Moez); EC-1..EC-3 fixed as release criteria; suspension applied once (PR #1 merged by mistake, `main` red, reverted the same day) |
 
 
-# 3. Estimation
+# Estimation
 
 *Source: `docs/team/estimation.md`*
 
@@ -320,7 +318,7 @@ Gaps already known from the commit history, to be confirmed with the hours:
   matched the API response shape and the UI controls.
 
 
-# 4. Risk register and exit criteria
+# Risk register and exit criteria
 
 *Source: `docs/team/risk_register.md`*
 
@@ -392,7 +390,7 @@ criteria EC-2 and EC-1 in the test plan are tied to R-01 / R-02 and R-05 / R-06 
 | WK-10 | R-04 | WK-12 | R-11 |
 
 
-# 5. Traceability
+# Traceability
 
 *Source: `docs/team/traceability.md`*
 
@@ -459,7 +457,7 @@ Tests in the final run: 44, all reported as passing. UC-01-D1 and UC-02-D1 are e
 Other Area 3 tests (not in this CSV): tests/team/recovery (4 pytest tests: FR-07, FR-01, BR3), tests/team/security (4 pytest tests: WK-08, FR-12; 1 expected failure), k6 workload for FR-01.
 
 
-# 6. Static analysis and metrics
+# Static analysis and metrics
 
 *Source: `docs/static_analysis.md`*
 
@@ -786,7 +784,7 @@ Place the following screenshots in the report:
 ---
 
 
-# 7. White-box unit testing
+# White-box unit testing
 
 *Source: `docs/whitebox_unit_testing.md`*
 
@@ -1096,7 +1094,7 @@ SQLALCHEMY_DISABLE_CEXT=1 python -m pytest ../tests/team/area1/test_services.py 
 ---
 
 
-# 8. Mutation analysis
+# Mutation analysis
 
 *Source: `docs/mutation_analysis.md`*
 
@@ -1349,7 +1347,7 @@ Additionally, 14 existing tests were **strengthened** (not new tests, but improv
 5. **Domain-specific operators find domain-specific bugs.** Generic mutators don't test calendar boundaries or balance thresholds with shifted values. Custom operators targeting business rules (BR-1, BR-4) provide deeper assurance.
 
 
-# 9. CI quality gate
+# CI quality gate
 
 *Source: `docs/ci_pipeline.md`*
 
@@ -1452,7 +1450,7 @@ All gates pass: tests, coverage, mutation, SonarCloud quality gate.
 | Mutation summary | `evidence/area1/03-mutation-testing/` |
 
 
-# 10. API and integration testing
+# API and integration testing
 
 *Source: `tests/team/api/README.md`*
 
@@ -1671,7 +1669,7 @@ The brief asks for root cause, severity, risk and fix per finding. Suggested fix
 - WK-10: add a unique or exclusion check at the database level, or lock the user's rows during submission.
 
 
-# 11. Automated test data generation: constraint change
+# Automated test data generation: constraint change
 
 Source: `tests/team/api/reports/constraint_change_demo.txt`
 
@@ -1716,7 +1714,7 @@ Changed: 3
 ```
 
 
-# 12. Use cases
+# Use cases
 
 *Source: `docs/team/use_cases/UC-01.md`*
 
@@ -2068,7 +2066,7 @@ Known behaviour found while reading the source (not a test flow): a request that
 | E1-E3 | No new user; the visitor stays on `/register` with the message visible. For E2 and E3 the existing account still signs in with its own password. |
 
 
-# 13. Usability and accessibility
+# Usability and accessibility
 
 *Source: `docs/team/accessibility.md`*
 
@@ -2191,7 +2189,7 @@ axe-core 4.14.1 (tags wcag2a, wcag2aa, wcag21a, wcag21aa, wcag22aa, best-practic
 - **approvals** before: color-contrast, robots-txt; after: none
 
 
-# 14. Defensive security
+# Defensive security
 
 *Source: `docs/team/security.md`*
 
@@ -2406,7 +2404,7 @@ which the tests in `tests/team/e2e/specs/security/access-control.spec.ts` write 
 | AC-13 | admin | open /approvals in the browser | allowed | URL is /approvals, heading "Leave approvals" shown | pass | `tests/team/e2e/reports/access/evidence/AC-13.png` |
 
 
-# 15. Performance and recovery
+# Performance and recovery
 
 *Source: `docs/team/performance.md`*
 
@@ -2640,7 +2638,7 @@ With `TESTING = True` Flask re-raises unhandled exceptions into the test instead
 which is why the first test catches `OperationalError` and the second turns propagation off.
 
 
-# 16. Defect management and root cause analysis
+# Defect management and root cause analysis
 
 *Source: `docs/team/defects.md`*
 
@@ -2829,7 +2827,7 @@ Trivial; High / Medium / Low). Risk ids refer to `docs/team/risk_register.md`. E
 - Preventive action: `U-03`, `U-04`, `U-05` run on every UI change.
 
 
-# 17. Monitoring: weekly progress and GQM
+# Monitoring: weekly progress and GQM
 
 *Source: `docs/team/progress/gqm.md`*
 
@@ -2928,7 +2926,7 @@ the point of view of the test team, in the local test environment.
 | Reopen rate | **0 %** (3 fixed: A11Y-02, A11Y-03, A11Y-05; 0 reopened) | The fixes are guarded by U-04, U-05 and the Lighthouse rerun, so a reopen would show as a failing test. The sample is small, so the number says little yet. |
 
 
-# 18. Test completion report and release decision
+# Test completion report and release decision
 
 *Source: `docs/team/completion_report.md`*
 
@@ -3021,7 +3019,7 @@ Conditions to change the decision to **release**:
 4. Run the full Playwright suite, including UC-04..UC-07, with every flow passing.
 
 
-# 19. AI-use record
+# AI-use record
 
 *Source: `docs/team/ai_use_record.md`*
 
@@ -3118,7 +3116,7 @@ can explain it.
 | 11 | 29 Nov | Risk ids in the area reports | `R-?` replaced in `endpoint_weaknesses.md`, `github_issues.md`, `defects_area3.md` | `grep "R-?"` finds none | |
 
 
-# 20. Evidence
+# Evidence
 
 ## Evidence index
 
