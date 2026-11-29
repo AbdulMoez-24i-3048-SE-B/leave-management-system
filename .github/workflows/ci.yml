@@ -21,7 +21,7 @@ jobs:
           cache-dependency-path: backend/requirements.txt
 
       - name: Install dependencies
-        run: pip install -r requirements.txt
+        run: pip install -r requirements.txt -r ../tests/team/api/requirements.txt
 
       # Area 1 unit tests with statement + branch coverage gate.
       # We use `coverage run` directly instead of pytest-cov because pytest-cov
@@ -29,7 +29,7 @@ jobs:
       # extensions (TypeError: 'InternalTraversal') on Linux CI runners.
       - name: Run Area 1 unit tests (coverage gate >= 100%)
         run: |
-          coverage run --branch --source=app/services \
+          coverage run --branch --source=app \
             -m pytest ../tests/team/area1/test_services.py \
             -v --tb=short \
             --junitxml=../tests/team/area1/test_results.xml
