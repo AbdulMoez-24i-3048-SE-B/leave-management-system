@@ -1,8 +1,8 @@
 {
-  "request": "POST http://localhost:5001/api/leave-requests/56/cancel",
+  "request": "POST http://localhost:5001/api/leave-requests/61/cancel",
   "status": 200,
   "body": {
-    "id": 56,
+    "id": 61,
     "employee": {
       "id": 2,
       "name": "Ananya Rao",
@@ -11,7 +11,7 @@
       "department": "Design",
       "job_title": "Product Designer",
       "joined_on": "2022-07-18",
-      "created_at": "2026-11-24T17:24:39.926764"
+      "created_at": "2026-11-29T16:18:44.630506"
     },
     "leave_type": {
       "id": 1,
@@ -28,7 +28,7 @@
     "reviewed_by": null,
     "reviewed_at": null,
     "review_note": null,
-    "created_at": "2026-11-24T17:32:04.332114",
-    "updated_at": "2026-11-24T17:32:04.487177"
+    "created_at": "2026-11-29T16:21:04.043668",
+    "updated_at": "2026-11-29T16:21:04.053698"
   }
 }

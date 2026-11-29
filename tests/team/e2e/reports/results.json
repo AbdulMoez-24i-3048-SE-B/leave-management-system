@@ -2,14 +2,14 @@
   "config": {
     "argv": [
       "C:\\Program Files\\nodejs\\node.exe",
-      "C:\\Users\\Ibrahim\\Desktop\\SQE_PROJETG\\repo\\tests\\team\\e2e\\node_modules\\@playwright\\test\\cli.js",
+      "D:\\FAST\\5th Semester\\SQE\\Project\\tests\\team\\e2e\\node_modules\\@playwright\\test\\cli.js",
       "test",
       "--project=use-cases",
       "--project=usability",
       "--project=security"
     ],
-    "configFile": "C:\\Users\\Ibrahim\\Desktop\\SQE_PROJETG\\repo\\tests\\team\\e2e\\playwright.config.ts",
-    "rootDir": "C:/Users/Ibrahim/Desktop/SQE_PROJETG/repo/tests/team/e2e/specs",
+    "configFile": "D:\\FAST\\5th Semester\\SQE\\Project\\tests\\team\\e2e\\playwright.config.ts",
+    "rootDir": "D:/FAST/5th Semester/SQE/Project/tests/team/e2e/specs",
     "failOnFlakyTests": false,
     "forbidOnly": false,
     "fullyParallel": false,
@@ -25,7 +25,7 @@
     "preserveOutput": "always",
     "projects": [
       {
-        "outputDir": "C:/Users/Ibrahim/Desktop/SQE_PROJETG/repo/tests/team/e2e/reports/artifacts",
+        "outputDir": "D:/FAST/5th Semester/SQE/Project/tests/team/e2e/reports/artifacts",
         "repeatEach": 1,
         "retries": 0,
         "metadata": {
@@ -33,7 +33,7 @@
         },
         "id": "use-cases",
         "name": "use-cases",
-        "testDir": "C:/Users/Ibrahim/Desktop/SQE_PROJETG/repo/tests/team/e2e/specs",
+        "testDir": "D:/FAST/5th Semester/SQE/Project/tests/team/e2e/specs",
         "testIgnore": [],
         "testMatch": [
           "use-cases/**/*.spec.ts"
@@ -41,7 +41,7 @@
         "timeout": 60000
       },
       {
-        "outputDir": "C:/Users/Ibrahim/Desktop/SQE_PROJETG/repo/tests/team/e2e/reports/artifacts",
+        "outputDir": "D:/FAST/5th Semester/SQE/Project/tests/team/e2e/reports/artifacts",
         "repeatEach": 1,
         "retries": 0,
         "metadata": {
@@ -49,7 +49,7 @@
         },
         "id": "usability",
         "name": "usability",
-        "testDir": "C:/Users/Ibrahim/Desktop/SQE_PROJETG/repo/tests/team/e2e/specs",
+        "testDir": "D:/FAST/5th Semester/SQE/Project/tests/team/e2e/specs",
         "testIgnore": [],
         "testMatch": [
           "usability/**/*.spec.ts"
@@ -57,7 +57,7 @@
         "timeout": 60000
       },
       {
-        "outputDir": "C:/Users/Ibrahim/Desktop/SQE_PROJETG/repo/tests/team/e2e/reports/artifacts",
+        "outputDir": "D:/FAST/5th Semester/SQE/Project/tests/team/e2e/reports/artifacts",
         "repeatEach": 1,
         "retries": 0,
         "metadata": {
@@ -65,7 +65,7 @@
         },
         "id": "accessibility",
         "name": "accessibility",
-        "testDir": "C:/Users/Ibrahim/Desktop/SQE_PROJETG/repo/tests/team/e2e/specs",
+        "testDir": "D:/FAST/5th Semester/SQE/Project/tests/team/e2e/specs",
         "testIgnore": [],
         "testMatch": [
           "accessibility/**/*.spec.ts"
@@ -73,7 +73,7 @@
         "timeout": 60000
       },
       {
-        "outputDir": "C:/Users/Ibrahim/Desktop/SQE_PROJETG/repo/tests/team/e2e/reports/artifacts",
+        "outputDir": "D:/FAST/5th Semester/SQE/Project/tests/team/e2e/reports/artifacts",
         "repeatEach": 1,
         "retries": 0,
         "metadata": {
@@ -81,7 +81,7 @@
         },
         "id": "security",
         "name": "security",
-        "testDir": "C:/Users/Ibrahim/Desktop/SQE_PROJETG/repo/tests/team/e2e/specs",
+        "testDir": "D:/FAST/5th Semester/SQE/Project/tests/team/e2e/specs",
         "testIgnore": [],
         "testMatch": [
           "security/**/*.spec.ts"
@@ -93,15 +93,15 @@
       {
         "grep": {},
         "grepInvert": null,
-        "outputDir": "C:\\Users\\Ibrahim\\Desktop\\SQE_PROJETG\\repo\\tests\\team\\e2e\\reports\\artifacts",
+        "outputDir": "D:\\FAST\\5th Semester\\SQE\\Project\\tests\\team\\e2e\\reports\\artifacts",
         "repeatEach": 1,
         "retries": 0,
         "metadata": {
           "actualWorkers": 1
         },
         "name": "use-cases",
-        "testDir": "C:\\Users\\Ibrahim\\Desktop\\SQE_PROJETG\\repo\\tests\\team\\e2e\\specs",
-        "snapshotDir": "C:\\Users\\Ibrahim\\Desktop\\SQE_PROJETG\\repo\\tests\\team\\e2e\\specs",
+        "testDir": "D:\\FAST\\5th Semester\\SQE\\Project\\tests\\team\\e2e\\specs",
+        "snapshotDir": "D:\\FAST\\5th Semester\\SQE\\Project\\tests\\team\\e2e\\specs",
         "testIgnore": [],
         "testMatch": "use-cases/**/*.spec.ts",
         "timeout": 60000,
@@ -136,15 +136,15 @@
       {
         "grep": {},
         "grepInvert": null,
-        "outputDir": "C:\\Users\\Ibrahim\\Desktop\\SQE_PROJETG\\repo\\tests\\team\\e2e\\reports\\artifacts",
+        "outputDir": "D:\\FAST\\5th Semester\\SQE\\Project\\tests\\team\\e2e\\reports\\artifacts",
         "repeatEach": 1,
         "retries": 0,
         "metadata": {
           "actualWorkers": 1
         },
         "name": "usability",
-        "testDir": "C:\\Users\\Ibrahim\\Desktop\\SQE_PROJETG\\repo\\tests\\team\\e2e\\specs",
-        "snapshotDir": "C:\\Users\\Ibrahim\\Desktop\\SQE_PROJETG\\repo\\tests\\team\\e2e\\specs",
+        "testDir": "D:\\FAST\\5th Semester\\SQE\\Project\\tests\\team\\e2e\\specs",
+        "snapshotDir": "D:\\FAST\\5th Semester\\SQE\\Project\\tests\\team\\e2e\\specs",
         "testIgnore": [],
         "testMatch": "usability/**/*.spec.ts",
         "timeout": 60000,
@@ -179,15 +179,15 @@
       {
         "grep": {},
         "grepInvert": null,
-        "outputDir": "C:\\Users\\Ibrahim\\Desktop\\SQE_PROJETG\\repo\\tests\\team\\e2e\\reports\\artifacts",
+        "outputDir": "D:\\FAST\\5th Semester\\SQE\\Project\\tests\\team\\e2e\\reports\\artifacts",
         "repeatEach": 1,
         "retries": 0,
         "metadata": {
           "actualWorkers": 1
         },
         "name": "security",
-        "testDir": "C:\\Users\\Ibrahim\\Desktop\\SQE_PROJETG\\repo\\tests\\team\\e2e\\specs",
-        "snapshotDir": "C:\\Users\\Ibrahim\\Desktop\\SQE_PROJETG\\repo\\tests\\team\\e2e\\specs",
+        "testDir": "D:\\FAST\\5th Semester\\SQE\\Project\\tests\\team\\e2e\\specs",
+        "snapshotDir": "D:\\FAST\\5th Semester\\SQE\\Project\\tests\\team\\e2e\\specs",
         "testIgnore": [],
         "testMatch": "security/**/*.spec.ts",
         "timeout": 60000,
@@ -286,12 +286,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 15332,
+                      "duration": 1417,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-24T17:25:10.708Z",
+                      "startTime": "2026-11-29T16:18:48.542Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -322,12 +322,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 8694,
+                      "duration": 1367,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-24T17:25:26.690Z",
+                      "startTime": "2026-11-29T16:18:50.034Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -359,12 +359,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 10788,
+                      "duration": 1323,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-24T17:25:35.460Z",
+                      "startTime": "2026-11-29T16:18:51.409Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -395,12 +395,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 9308,
+                      "duration": 1381,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-24T17:25:46.301Z",
+                      "startTime": "2026-11-29T16:18:52.743Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -431,12 +431,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 8564,
+                      "duration": 1290,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-24T17:25:55.656Z",
+                      "startTime": "2026-11-29T16:18:54.132Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -467,12 +467,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 8714,
+                      "duration": 1474,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-24T17:26:04.262Z",
+                      "startTime": "2026-11-29T16:18:55.427Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -504,12 +504,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 7621,
+                      "duration": 1405,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-24T17:26:13.035Z",
+                      "startTime": "2026-11-29T16:18:56.906Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -541,12 +541,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 8707,
+                      "duration": 1389,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-24T17:26:20.711Z",
+                      "startTime": "2026-11-29T16:18:58.321Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -577,12 +577,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 10090,
+                      "duration": 1396,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-24T17:26:29.462Z",
+                      "startTime": "2026-11-29T16:18:59.719Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -609,7 +609,7 @@
                       "type": "fail",
                       "description": "DEF-A3-01: hint shows this year's balance for a request in another year",
                       "location": {
-                        "file": "C:\\Users\\Ibrahim\\Desktop\\SQE_PROJETG\\repo\\tests\\team\\e2e\\specs\\use-cases\\uc01-apply-leave.spec.ts",
+                        "file": "D:\\FAST\\5th Semester\\SQE\\Project\\tests\\team\\e2e\\specs\\use-cases\\uc01-apply-leave.spec.ts",
                         "line": 133,
                         "column": 10
                       }
@@ -623,12 +623,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "failed",
-                      "duration": 24410,
+                      "duration": 16030,
                       "error": {
                         "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText(/needs 13 days, but you only have 12 days/)\nExpected: visible\nTimeout: 15000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByText(/needs 13 days, but you only have 12 days/) with timeout 15000ms\u001b[22m\n\u001b[2m  - waiting for getByText(/needs 13 days, but you only have 12 days/)\u001b[22m\n",
-                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText(/needs 13 days, but you only have 12 days/)\nExpected: visible\nTimeout: 15000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByText(/needs 13 days, but you only have 12 days/) with timeout 15000ms\u001b[22m\n\u001b[2m  - waiting for getByText(/needs 13 days, but you only have 12 days/)\u001b[22m\n\n    at C:\\Users\\Ibrahim\\Desktop\\SQE_PROJETG\\repo\\tests\\team\\e2e\\specs\\use-cases\\uc01-apply-leave.spec.ts:137:78",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText(/needs 13 days, but you only have 12 days/)\nExpected: visible\nTimeout: 15000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByText(/needs 13 days, but you only have 12 days/) with timeout 15000ms\u001b[22m\n\u001b[2m  - waiting for getByText(/needs 13 days, but you only have 12 days/)\u001b[22m\n\n    at D:\\FAST\\5th Semester\\SQE\\Project\\tests\\team\\e2e\\specs\\use-cases\\uc01-apply-leave.spec.ts:137:78",
                         "location": {
-                          "file": "C:\\Users\\Ibrahim\\Desktop\\SQE_PROJETG\\repo\\tests\\team\\e2e\\specs\\use-cases\\uc01-apply-leave.spec.ts",
+                          "file": "D:\\FAST\\5th Semester\\SQE\\Project\\tests\\team\\e2e\\specs\\use-cases\\uc01-apply-leave.spec.ts",
                           "column": 78,
                           "line": 137
                         },
@@ -637,23 +637,23 @@
                       "errors": [
                         {
                           "location": {
-                            "file": "C:\\Users\\Ibrahim\\Desktop\\SQE_PROJETG\\repo\\tests\\team\\e2e\\specs\\use-cases\\uc01-apply-leave.spec.ts",
+                            "file": "D:\\FAST\\5th Semester\\SQE\\Project\\tests\\team\\e2e\\specs\\use-cases\\uc01-apply-leave.spec.ts",
                             "column": 78,
                             "line": 137
                           },
-                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText(/needs 13 days, but you only have 12 days/)\nExpected: visible\nTimeout: 15000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByText(/needs 13 days, but you only have 12 days/) with timeout 15000ms\u001b[22m\n\u001b[2m  - waiting for getByText(/needs 13 days, but you only have 12 days/)\u001b[22m\n\n\n  135 |     await openApplyDialog(page);\n  136 |     await fillApplyForm(page, { type: 'Casual', start: w.start, end: w.end, reason: REASON + ' D1' });\n> 137 |     await expect(page.getByText(/needs 13 days, but you only have 12 days/)).toBeVisible();\n      |                                                                              ^\n  138 |   });\n  139 | });\n  140 |\n    at C:\\Users\\Ibrahim\\Desktop\\SQE_PROJETG\\repo\\tests\\team\\e2e\\specs\\use-cases\\uc01-apply-leave.spec.ts:137:78"
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText(/needs 13 days, but you only have 12 days/)\nExpected: visible\nTimeout: 15000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByText(/needs 13 days, but you only have 12 days/) with timeout 15000ms\u001b[22m\n\u001b[2m  - waiting for getByText(/needs 13 days, but you only have 12 days/)\u001b[22m\n\n\n  135 |     await openApplyDialog(page);\n  136 |     await fillApplyForm(page, { type: 'Casual', start: w.start, end: w.end, reason: REASON + ' D1' });\n> 137 |     await expect(page.getByText(/needs 13 days, but you only have 12 days/)).toBeVisible();\n      |                                                                              ^\n  138 |   });\n  139 | });\n  140 |\n    at D:\\FAST\\5th Semester\\SQE\\Project\\tests\\team\\e2e\\specs\\use-cases\\uc01-apply-leave.spec.ts:137:78"
                         }
                       ],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-24T17:26:39.599Z",
+                      "startTime": "2026-11-29T16:19:01.124Z",
                       "annotations": [
                         {
                           "type": "fail",
                           "description": "DEF-A3-01: hint shows this year's balance for a request in another year",
                           "location": {
-                            "file": "C:\\Users\\Ibrahim\\Desktop\\SQE_PROJETG\\repo\\tests\\team\\e2e\\specs\\use-cases\\uc01-apply-leave.spec.ts",
+                            "file": "D:\\FAST\\5th Semester\\SQE\\Project\\tests\\team\\e2e\\specs\\use-cases\\uc01-apply-leave.spec.ts",
                             "line": 133,
                             "column": 10
                           }
@@ -663,11 +663,11 @@
                         {
                           "name": "error-context",
                           "contentType": "text/markdown",
-                          "path": "C:\\Users\\Ibrahim\\Desktop\\SQE_PROJETG\\repo\\tests\\team\\e2e\\reports\\artifacts\\use-cases-uc01-apply-leave-8de7f-he-year-of-the-chosen-dates-use-cases\\error-context.md"
+                          "path": "D:\\FAST\\5th Semester\\SQE\\Project\\tests\\team\\e2e\\reports\\artifacts\\use-cases-uc01-apply-leave-8de7f-he-year-of-the-chosen-dates-use-cases\\error-context.md"
                         }
                       ],
                       "errorLocation": {
-                        "file": "C:\\Users\\Ibrahim\\Desktop\\SQE_PROJETG\\repo\\tests\\team\\e2e\\specs\\use-cases\\uc01-apply-leave.spec.ts",
+                        "file": "D:\\FAST\\5th Semester\\SQE\\Project\\tests\\team\\e2e\\specs\\use-cases\\uc01-apply-leave.spec.ts",
                         "column": 78,
                         "line": 137
                       }
@@ -718,12 +718,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 19865,
+                      "duration": 1665,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-24T17:27:04.115Z",
+                      "startTime": "2026-11-29T16:19:17.172Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -754,12 +754,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 10851,
+                      "duration": 1623,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-24T17:27:24.210Z",
+                      "startTime": "2026-11-29T16:19:18.842Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -791,12 +791,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 10355,
+                      "duration": 1585,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-24T17:27:35.108Z",
+                      "startTime": "2026-11-29T16:19:20.471Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -827,12 +827,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 16625,
+                      "duration": 2632,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-24T17:27:45.499Z",
+                      "startTime": "2026-11-29T16:19:22.061Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -864,12 +864,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 12247,
+                      "duration": 1599,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-24T17:28:02.165Z",
+                      "startTime": "2026-11-29T16:19:24.701Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -901,12 +901,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 13974,
+                      "duration": 2366,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-24T17:28:14.466Z",
+                      "startTime": "2026-11-29T16:19:26.304Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -933,7 +933,7 @@
                       "type": "fail",
                       "description": "DEF-A3-01: review dialog uses this year's balance",
                       "location": {
-                        "file": "C:\\Users\\Ibrahim\\Desktop\\SQE_PROJETG\\repo\\tests\\team\\e2e\\specs\\use-cases\\uc02-review-leave.spec.ts",
+                        "file": "D:\\FAST\\5th Semester\\SQE\\Project\\tests\\team\\e2e\\specs\\use-cases\\uc02-review-leave.spec.ts",
                         "line": 123,
                         "column": 10
                       }
@@ -947,12 +947,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "failed",
-                      "duration": 29712,
+                      "duration": 16954,
                       "error": {
                         "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('dialog', { name: 'Review leave request' }).getByText(/needs 8 days, but only 4 days remain/)\nExpected: visible\nTimeout: 15000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByRole('dialog', { name: 'Review leave request' }).getByText(/needs 8 days, but only 4 days remain/) with timeout 15000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('dialog', { name: 'Review leave request' }).getByText(/needs 8 days, but only 4 days remain/)\u001b[22m\n",
-                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('dialog', { name: 'Review leave request' }).getByText(/needs 8 days, but only 4 days remain/)\nExpected: visible\nTimeout: 15000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByRole('dialog', { name: 'Review leave request' }).getByText(/needs 8 days, but only 4 days remain/) with timeout 15000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('dialog', { name: 'Review leave request' }).getByText(/needs 8 days, but only 4 days remain/)\u001b[22m\n\n    at C:\\Users\\Ibrahim\\Desktop\\SQE_PROJETG\\repo\\tests\\team\\e2e\\specs\\use-cases\\uc02-review-leave.spec.ts:133:76",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('dialog', { name: 'Review leave request' }).getByText(/needs 8 days, but only 4 days remain/)\nExpected: visible\nTimeout: 15000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByRole('dialog', { name: 'Review leave request' }).getByText(/needs 8 days, but only 4 days remain/) with timeout 15000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('dialog', { name: 'Review leave request' }).getByText(/needs 8 days, but only 4 days remain/)\u001b[22m\n\n    at D:\\FAST\\5th Semester\\SQE\\Project\\tests\\team\\e2e\\specs\\use-cases\\uc02-review-leave.spec.ts:133:76",
                         "location": {
-                          "file": "C:\\Users\\Ibrahim\\Desktop\\SQE_PROJETG\\repo\\tests\\team\\e2e\\specs\\use-cases\\uc02-review-leave.spec.ts",
+                          "file": "D:\\FAST\\5th Semester\\SQE\\Project\\tests\\team\\e2e\\specs\\use-cases\\uc02-review-leave.spec.ts",
                           "column": 76,
                           "line": 133
                         },
@@ -961,23 +961,23 @@
                       "errors": [
                         {
                           "location": {
-                            "file": "C:\\Users\\Ibrahim\\Desktop\\SQE_PROJETG\\repo\\tests\\team\\e2e\\specs\\use-cases\\uc02-review-leave.spec.ts",
+                            "file": "D:\\FAST\\5th Semester\\SQE\\Project\\tests\\team\\e2e\\specs\\use-cases\\uc02-review-leave.spec.ts",
                             "column": 76,
                             "line": 133
                           },
-                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('dialog', { name: 'Review leave request' }).getByText(/needs 8 days, but only 4 days remain/)\nExpected: visible\nTimeout: 15000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByRole('dialog', { name: 'Review leave request' }).getByText(/needs 8 days, but only 4 days remain/) with timeout 15000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('dialog', { name: 'Review leave request' }).getByText(/needs 8 days, but only 4 days remain/)\u001b[22m\n\n\n  131 |\n  132 |     const dialog = await openReview(page, 'UC-02 D1 second eight days');\n> 133 |     await expect(dialog.getByText(/needs 8 days, but only 4 days remain/)).toBeVisible();\n      |                                                                            ^\n  134 |     await expect(dialog.getByRole('button', { name: 'Approve' })).toBeDisabled();\n  135 |   });\n  136 |\n    at C:\\Users\\Ibrahim\\Desktop\\SQE_PROJETG\\repo\\tests\\team\\e2e\\specs\\use-cases\\uc02-review-leave.spec.ts:133:76"
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('dialog', { name: 'Review leave request' }).getByText(/needs 8 days, but only 4 days remain/)\nExpected: visible\nTimeout: 15000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByRole('dialog', { name: 'Review leave request' }).getByText(/needs 8 days, but only 4 days remain/) with timeout 15000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('dialog', { name: 'Review leave request' }).getByText(/needs 8 days, but only 4 days remain/)\u001b[22m\n\n\n  131 |\n  132 |     const dialog = await openReview(page, 'UC-02 D1 second eight days');\n> 133 |     await expect(dialog.getByText(/needs 8 days, but only 4 days remain/)).toBeVisible();\n      |                                                                            ^\n  134 |     await expect(dialog.getByRole('button', { name: 'Approve' })).toBeDisabled();\n  135 |   });\n  136 |\n    at D:\\FAST\\5th Semester\\SQE\\Project\\tests\\team\\e2e\\specs\\use-cases\\uc02-review-leave.spec.ts:133:76"
                         }
                       ],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-24T17:28:28.496Z",
+                      "startTime": "2026-11-29T16:19:28.676Z",
                       "annotations": [
                         {
                           "type": "fail",
                           "description": "DEF-A3-01: review dialog uses this year's balance",
                           "location": {
-                            "file": "C:\\Users\\Ibrahim\\Desktop\\SQE_PROJETG\\repo\\tests\\team\\e2e\\specs\\use-cases\\uc02-review-leave.spec.ts",
+                            "file": "D:\\FAST\\5th Semester\\SQE\\Project\\tests\\team\\e2e\\specs\\use-cases\\uc02-review-leave.spec.ts",
                             "line": 123,
                             "column": 10
                           }
@@ -987,11 +987,11 @@
                         {
                           "name": "error-context",
                           "contentType": "text/markdown",
-                          "path": "C:\\Users\\Ibrahim\\Desktop\\SQE_PROJETG\\repo\\tests\\team\\e2e\\reports\\artifacts\\use-cases-uc02-review-leav-ca1df--year-has-too-few-days-left-use-cases\\error-context.md"
+                          "path": "D:\\FAST\\5th Semester\\SQE\\Project\\tests\\team\\e2e\\reports\\artifacts\\use-cases-uc02-review-leav-ca1df--year-has-too-few-days-left-use-cases\\error-context.md"
                         }
                       ],
                       "errorLocation": {
-                        "file": "C:\\Users\\Ibrahim\\Desktop\\SQE_PROJETG\\repo\\tests\\team\\e2e\\specs\\use-cases\\uc02-review-leave.spec.ts",
+                        "file": "D:\\FAST\\5th Semester\\SQE\\Project\\tests\\team\\e2e\\specs\\use-cases\\uc02-review-leave.spec.ts",
                         "column": 76,
                         "line": 133
                       }
@@ -1024,12 +1024,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 11048,
+                      "duration": 1670,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-24T17:28:58.298Z",
+                      "startTime": "2026-11-29T16:19:45.637Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -1061,12 +1061,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 12529,
+                      "duration": 1566,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-24T17:29:09.405Z",
+                      "startTime": "2026-11-29T16:19:47.315Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -1115,12 +1115,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 9273,
+                      "duration": 1688,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-24T17:29:21.999Z",
+                      "startTime": "2026-11-29T16:19:48.894Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -1152,12 +1152,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 10167,
+                      "duration": 1787,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-24T17:29:31.320Z",
+                      "startTime": "2026-11-29T16:19:50.591Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -1188,12 +1188,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 7880,
+                      "duration": 1673,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-24T17:29:41.526Z",
+                      "startTime": "2026-11-29T16:19:52.390Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -1225,12 +1225,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 6696,
+                      "duration": 1216,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-24T17:29:49.466Z",
+                      "startTime": "2026-11-29T16:19:54.070Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -1262,12 +1262,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 10917,
+                      "duration": 1313,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-24T17:29:56.213Z",
+                      "startTime": "2026-11-29T16:19:55.291Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -1285,6 +1285,1106 @@
       ]
     },
     {
+      "title": "use-cases\\uc04-view-balances.spec.ts",
+      "file": "use-cases/uc04-view-balances.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "UC-04 View leave balances",
+          "file": "use-cases/uc04-view-balances.spec.ts",
+          "line": 45,
+          "column": 6,
+          "specs": [
+            {
+              "title": "UC-04-M1 main: dashboard cards match the stored balances",
+              "ok": true,
+              "tags": [
+                "FR-06"
+              ],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "use-cases",
+                  "projectName": "use-cases",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1241,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-29T16:19:56.616Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "9d68867041d4cd29f0f5-1289f3eaf3bd466e2c83",
+              "file": "use-cases/uc04-view-balances.spec.ts",
+              "line": 46,
+              "column": 3
+            },
+            {
+              "title": "UC-04-A1 alternative: the My leave strip shows the same balances",
+              "ok": true,
+              "tags": [
+                "FR-06"
+              ],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "use-cases",
+                  "projectName": "use-cases",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1156,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-29T16:19:57.862Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "9d68867041d4cd29f0f5-84f2e3ca12204d1646fb",
+              "file": "use-cases/uc04-view-balances.spec.ts",
+              "line": 63,
+              "column": 3
+            },
+            {
+              "title": "UC-04-A2 alternative: an approval this year lowers the balance shown",
+              "ok": true,
+              "tags": [
+                "FR-06",
+                "FR-07",
+                "BR1"
+              ],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "use-cases",
+                  "projectName": "use-cases",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1395,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-29T16:19:59.026Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "9d68867041d4cd29f0f5-2f5d92dfa26eac65e321",
+              "file": "use-cases/uc04-view-balances.spec.ts",
+              "line": 76,
+              "column": 3
+            },
+            {
+              "title": "UC-04-A3 alternative: an approval next year leaves this year unchanged",
+              "ok": true,
+              "tags": [
+                "FR-06",
+                "FR-07"
+              ],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "use-cases",
+                  "projectName": "use-cases",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1449,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-29T16:20:00.425Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "9d68867041d4cd29f0f5-e01cffbdf3c1fecf268a",
+              "file": "use-cases/uc04-view-balances.spec.ts",
+              "line": 95,
+              "column": 3
+            },
+            {
+              "title": "UC-04-E1 exception: a token the server no longer accepts",
+              "ok": true,
+              "tags": [
+                "FR-12"
+              ],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "use-cases",
+                  "projectName": "use-cases",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1147,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-29T16:20:01.880Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "9d68867041d4cd29f0f5-bf0352a46e7c8b1b998d",
+              "file": "use-cases/uc04-view-balances.spec.ts",
+              "line": 110,
+              "column": 3
+            },
+            {
+              "title": "UC-04-E2 exception: the dashboard fails to load, then Try again",
+              "ok": true,
+              "tags": [
+                "FR-06"
+              ],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "use-cases",
+                  "projectName": "use-cases",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1237,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-29T16:20:03.031Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "9d68867041d4cd29f0f5-f378f6b702dfa876672a",
+              "file": "use-cases/uc04-view-balances.spec.ts",
+              "line": 125,
+              "column": 3
+            },
+            {
+              "title": "UC-04-E3 exception: another employee's balance is refused",
+              "ok": true,
+              "tags": [
+                "FR-12"
+              ],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "use-cases",
+                  "projectName": "use-cases",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 284,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-29T16:20:04.274Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "9d68867041d4cd29f0f5-d746f71f8379fb4d169d",
+              "file": "use-cases/uc04-view-balances.spec.ts",
+              "line": 141,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "use-cases\\uc05-team-directory.spec.ts",
+      "file": "use-cases/uc05-team-directory.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "UC-05 Browse the team directory",
+          "file": "use-cases/uc05-team-directory.spec.ts",
+          "line": 24,
+          "column": 6,
+          "specs": [
+            {
+              "title": "UC-05-M1 main: every active employee with their stored balances",
+              "ok": true,
+              "tags": [
+                "FR-06"
+              ],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "use-cases",
+                  "projectName": "use-cases",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1252,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-29T16:20:04.567Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "a962c4354c113df945db-f379ac78419539815f60",
+              "file": "use-cases/uc05-team-directory.spec.ts",
+              "line": 29,
+              "column": 3
+            },
+            {
+              "title": "UC-05-A1 alternative: search by name",
+              "ok": true,
+              "tags": [
+                "FR-06"
+              ],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "use-cases",
+                  "projectName": "use-cases",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1166,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-29T16:20:05.823Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "a962c4354c113df945db-a8a1347adee53ef7f328",
+              "file": "use-cases/uc05-team-directory.spec.ts",
+              "line": 48,
+              "column": 3
+            },
+            {
+              "title": "UC-05-A2 alternative: filter by department, then all departments",
+              "ok": true,
+              "tags": [
+                "FR-06"
+              ],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "use-cases",
+                  "projectName": "use-cases",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1227,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-29T16:20:06.995Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "a962c4354c113df945db-0ccffa0dfd11df429dfa",
+              "file": "use-cases/uc05-team-directory.spec.ts",
+              "line": 55,
+              "column": 3
+            },
+            {
+              "title": "UC-05-A3 alternative: a new request raises the pending count",
+              "ok": true,
+              "tags": [
+                "FR-01",
+                "FR-06"
+              ],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "use-cases",
+                  "projectName": "use-cases",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1494,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-29T16:20:08.227Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "a962c4354c113df945db-bcfe059a9132c63ce153",
+              "file": "use-cases/uc05-team-directory.spec.ts",
+              "line": 68,
+              "column": 3
+            },
+            {
+              "title": "UC-05-E1 exception: no one matches, then Clear filters",
+              "ok": true,
+              "tags": [
+                "FR-06"
+              ],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "use-cases",
+                  "projectName": "use-cases",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1218,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-29T16:20:09.728Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "a962c4354c113df945db-7336474d7e3e7928eb54",
+              "file": "use-cases/uc05-team-directory.spec.ts",
+              "line": 84,
+              "column": 3
+            },
+            {
+              "title": "UC-05-E2 exception: the directory fails to load, then Try again",
+              "ok": true,
+              "tags": [
+                "FR-06"
+              ],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "use-cases",
+                  "projectName": "use-cases",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1144,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-29T16:20:10.951Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "a962c4354c113df945db-c401a4fb64c94b29d28f",
+              "file": "use-cases/uc05-team-directory.spec.ts",
+              "line": 97,
+              "column": 3
+            },
+            {
+              "title": "UC-05-E3 known defect: an employee without a department under \"Unassigned\"",
+              "ok": true,
+              "tags": [
+                "FR-06"
+              ],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "fail",
+                      "description": "WK-13: the Unassigned tab shows nobody",
+                      "location": {
+                        "file": "D:\\FAST\\5th Semester\\SQE\\Project\\tests\\team\\e2e\\specs\\use-cases\\uc05-team-directory.spec.ts",
+                        "line": 114,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "failed",
+                  "projectId": "use-cases",
+                  "projectName": "use-cases",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 16141,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('article.team-card').filter({ has: getByRole('heading', { name: 'Uc Five 1795969212264', exact: true }) })\nExpected: visible\nTimeout: 15000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" locator('article.team-card').filter({ has: getByRole('heading', { name: 'Uc Five 1795969212264', exact: true }) }) with timeout 15000ms\u001b[22m\n\u001b[2m  - waiting for locator('article.team-card').filter({ has: getByRole('heading', { name: 'Uc Five 1795969212264', exact: true }) })\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('article.team-card').filter({ has: getByRole('heading', { name: 'Uc Five 1795969212264', exact: true }) })\nExpected: visible\nTimeout: 15000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" locator('article.team-card').filter({ has: getByRole('heading', { name: 'Uc Five 1795969212264', exact: true }) }) with timeout 15000ms\u001b[22m\n\u001b[2m  - waiting for locator('article.team-card').filter({ has: getByRole('heading', { name: 'Uc Five 1795969212264', exact: true }) })\u001b[22m\n\n    at D:\\FAST\\5th Semester\\SQE\\Project\\tests\\team\\e2e\\specs\\use-cases\\uc05-team-directory.spec.ts:127:36",
+                        "location": {
+                          "file": "D:\\FAST\\5th Semester\\SQE\\Project\\tests\\team\\e2e\\specs\\use-cases\\uc05-team-directory.spec.ts",
+                          "column": 36,
+                          "line": 127
+                        },
+                        "snippet": " \u001b[90m 125 |\u001b[39m     \u001b[36mawait\u001b[39m expect(card(page\u001b[33m,\u001b[39m name))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m 126 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'tab'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Unassigned'\u001b[39m })\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 127 |\u001b[39m     \u001b[36mawait\u001b[39m expect(card(page\u001b[33m,\u001b[39m name))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                    \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 128 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 129 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 130 |\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\FAST\\5th Semester\\SQE\\Project\\tests\\team\\e2e\\specs\\use-cases\\uc05-team-directory.spec.ts",
+                            "column": 36,
+                            "line": 127
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('article.team-card').filter({ has: getByRole('heading', { name: 'Uc Five 1795969212264', exact: true }) })\nExpected: visible\nTimeout: 15000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" locator('article.team-card').filter({ has: getByRole('heading', { name: 'Uc Five 1795969212264', exact: true }) }) with timeout 15000ms\u001b[22m\n\u001b[2m  - waiting for locator('article.team-card').filter({ has: getByRole('heading', { name: 'Uc Five 1795969212264', exact: true }) })\u001b[22m\n\n\n  125 |     await expect(card(page, name)).toBeVisible();\n  126 |     await page.getByRole('tab', { name: 'Unassigned' }).click();\n> 127 |     await expect(card(page, name)).toBeVisible();\n      |                                    ^\n  128 |   });\n  129 | });\n  130 |\n    at D:\\FAST\\5th Semester\\SQE\\Project\\tests\\team\\e2e\\specs\\use-cases\\uc05-team-directory.spec.ts:127:36"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-29T16:20:12.100Z",
+                      "annotations": [
+                        {
+                          "type": "fail",
+                          "description": "WK-13: the Unassigned tab shows nobody",
+                          "location": {
+                            "file": "D:\\FAST\\5th Semester\\SQE\\Project\\tests\\team\\e2e\\specs\\use-cases\\uc05-team-directory.spec.ts",
+                            "line": 114,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\FAST\\5th Semester\\SQE\\Project\\tests\\team\\e2e\\reports\\artifacts\\use-cases-uc05-team-direct-584b3-epartment-under-Unassigned--use-cases\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\FAST\\5th Semester\\SQE\\Project\\tests\\team\\e2e\\specs\\use-cases\\uc05-team-directory.spec.ts",
+                        "column": 36,
+                        "line": 127
+                      }
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "a962c4354c113df945db-9b5537c6452179b0139b",
+              "file": "use-cases/uc05-team-directory.spec.ts",
+              "line": 113,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "use-cases\\uc06-admin-dashboard.spec.ts",
+      "file": "use-cases/uc06-admin-dashboard.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "UC-06 Admin reviews the company dashboard",
+          "file": "use-cases/uc06-admin-dashboard.spec.ts",
+          "line": 43,
+          "column": 6,
+          "specs": [
+            {
+              "title": "UC-06-M1 main: the summary matches the stored figures",
+              "ok": true,
+              "tags": [
+                "FR-10"
+              ],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "use-cases",
+                  "projectName": "use-cases",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1287,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-29T16:20:28.270Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "b7187667b6815bb085e5-2c27cfe78b6d95236d0f",
+              "file": "use-cases/uc06-admin-dashboard.spec.ts",
+              "line": 44,
+              "column": 3
+            },
+            {
+              "title": "UC-06-A1 alternative: a new request raises the pending count",
+              "ok": true,
+              "tags": [
+                "FR-01",
+                "FR-10"
+              ],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "use-cases",
+                  "projectName": "use-cases",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1528,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-29T16:20:29.563Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "b7187667b6815bb085e5-ed48ee78d09e6fd4e07d",
+              "file": "use-cases/uc06-admin-dashboard.spec.ts",
+              "line": 58,
+              "column": 3
+            },
+            {
+              "title": "UC-06-A2 alternative: an approval this year adds to approved days",
+              "ok": true,
+              "tags": [
+                "FR-07",
+                "FR-10"
+              ],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "use-cases",
+                  "projectName": "use-cases",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1530,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-29T16:20:31.097Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "b7187667b6815bb085e5-4497765f335b423bc317",
+              "file": "use-cases/uc06-admin-dashboard.spec.ts",
+              "line": 71,
+              "column": 3
+            },
+            {
+              "title": "UC-06-A3 alternative: Open queue goes to the approval queue",
+              "ok": true,
+              "tags": [
+                "FR-10"
+              ],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "use-cases",
+                  "projectName": "use-cases",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1163,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-29T16:20:32.636Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "b7187667b6815bb085e5-a461383a5b9a52b512ee",
+              "file": "use-cases/uc06-admin-dashboard.spec.ts",
+              "line": 87,
+              "column": 3
+            },
+            {
+              "title": "UC-06-E1 exception: the dashboard fails to load, then Try again",
+              "ok": true,
+              "tags": [
+                "FR-10"
+              ],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "use-cases",
+                  "projectName": "use-cases",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1204,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-29T16:20:33.805Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "b7187667b6815bb085e5-337a564ec0cc4fbfb55e",
+              "file": "use-cases/uc06-admin-dashboard.spec.ts",
+              "line": 94,
+              "column": 3
+            },
+            {
+              "title": "UC-06-E2 exception: nothing pending shows the empty state",
+              "ok": true,
+              "tags": [
+                "FR-10"
+              ],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "use-cases",
+                  "projectName": "use-cases",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1258,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-29T16:20:35.014Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "b7187667b6815bb085e5-505e0f298695c94fde42",
+              "file": "use-cases/uc06-admin-dashboard.spec.ts",
+              "line": 109,
+              "column": 3
+            },
+            {
+              "title": "UC-06-E3 exception: an employee gets the employee dashboard",
+              "ok": true,
+              "tags": [
+                "FR-10",
+                "FR-12"
+              ],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "use-cases",
+                  "projectName": "use-cases",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1233,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-29T16:20:36.280Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "b7187667b6815bb085e5-ffb5f0c8851fc8268de4",
+              "file": "use-cases/uc06-admin-dashboard.spec.ts",
+              "line": 126,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "use-cases\\uc07-register-account.spec.ts",
+      "file": "use-cases/uc07-register-account.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "UC-07 Register an employee account",
+          "file": "use-cases/uc07-register-account.spec.ts",
+          "line": 44,
+          "column": 6,
+          "specs": [
+            {
+              "title": "UC-07-M1 main: register with every field",
+              "ok": true,
+              "tags": [
+                "FR-12",
+                "FR-06",
+                "BR1"
+              ],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "use-cases",
+                  "projectName": "use-cases",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1953,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-29T16:20:37.522Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "5d889895561ed001baca-0ccf6624cbc7bb350af3",
+              "file": "use-cases/uc07-register-account.spec.ts",
+              "line": 45,
+              "column": 3
+            },
+            {
+              "title": "UC-07-A1 alternative: optional fields left empty",
+              "ok": true,
+              "tags": [
+                "FR-12",
+                "FR-06"
+              ],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "use-cases",
+                  "projectName": "use-cases",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1883,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-29T16:20:39.482Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "5d889895561ed001baca-5d64d229c3b008c77bf7",
+              "file": "use-cases/uc07-register-account.spec.ts",
+              "line": 58,
+              "column": 3
+            },
+            {
+              "title": "UC-07-A2 alternative: start from the sign-in page",
+              "ok": true,
+              "tags": [
+                "FR-12"
+              ],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "use-cases",
+                  "projectName": "use-cases",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2812,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-29T16:20:41.370Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "5d889895561ed001baca-ad38d22f77bbaee48b13",
+              "file": "use-cases/uc07-register-account.spec.ts",
+              "line": 71,
+              "column": 3
+            },
+            {
+              "title": "UC-07-E1 exception: client-side field errors",
+              "ok": true,
+              "tags": [
+                "FR-12"
+              ],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "use-cases",
+                  "projectName": "use-cases",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1728,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-29T16:20:44.194Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "5d889895561ed001baca-9c1b02b848984bd02921",
+              "file": "use-cases/uc07-register-account.spec.ts",
+              "line": 83,
+              "column": 3
+            },
+            {
+              "title": "UC-07-E2 exception: the email is already registered",
+              "ok": true,
+              "tags": [
+                "FR-12"
+              ],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "use-cases",
+                  "projectName": "use-cases",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1936,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-29T16:20:45.928Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "5d889895561ed001baca-1e2e2459ada491289dd9",
+              "file": "use-cases/uc07-register-account.spec.ts",
+              "line": 97,
+              "column": 3
+            },
+            {
+              "title": "UC-07-E3 exception: the same email in capitals",
+              "ok": true,
+              "tags": [
+                "FR-12"
+              ],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "use-cases",
+                  "projectName": "use-cases",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1796,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-29T16:20:47.870Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "5d889895561ed001baca-0d4f5c0473132560b615",
+              "file": "use-cases/uc07-register-account.spec.ts",
+              "line": 109,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
       "title": "usability\\usability.spec.ts",
       "file": "usability/usability.spec.ts",
       "column": 0,
@@ -1294,7 +2394,7 @@
         {
           "title": "Usability",
           "file": "usability/usability.spec.ts",
-          "line": 57,
+          "line": 66,
           "column": 6,
           "specs": [
             {
@@ -1317,12 +2417,12 @@
                       "workerIndex": 1,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 13121,
+                      "duration": 2700,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-24T17:30:26.443Z",
+                      "startTime": "2026-11-29T16:20:50.076Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -1332,7 +2432,7 @@
               ],
               "id": "e30b85a79d31789685fe-b2166ec3ce0c370eb2dd",
               "file": "usability/usability.spec.ts",
-              "line": 58,
+              "line": 67,
               "column": 3
             },
             {
@@ -1353,12 +2453,12 @@
                       "workerIndex": 1,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 9827,
+                      "duration": 1611,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-24T17:30:40.298Z",
+                      "startTime": "2026-11-29T16:20:52.847Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -1368,7 +2468,7 @@
               ],
               "id": "e30b85a79d31789685fe-4fb2fa6846888be6a90d",
               "file": "usability/usability.spec.ts",
-              "line": 92,
+              "line": 101,
               "column": 3
             },
             {
@@ -1389,12 +2489,12 @@
                       "workerIndex": 1,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 17664,
+                      "duration": 1516,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-24T17:30:50.163Z",
+                      "startTime": "2026-11-29T16:20:54.465Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -1404,7 +2504,7 @@
               ],
               "id": "e30b85a79d31789685fe-f064bb2ed7d44b152c16",
               "file": "usability/usability.spec.ts",
-              "line": 109,
+              "line": 118,
               "column": 3
             },
             {
@@ -1425,12 +2525,12 @@
                       "workerIndex": 1,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 5244,
+                      "duration": 1270,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-24T17:31:07.893Z",
+                      "startTime": "2026-11-29T16:20:55.989Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -1440,7 +2540,7 @@
               ],
               "id": "e30b85a79d31789685fe-95124e6bd44c8e789b58",
               "file": "usability/usability.spec.ts",
-              "line": 147,
+              "line": 162,
               "column": 3
             },
             {
@@ -1461,12 +2561,12 @@
                       "workerIndex": 1,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 6811,
+                      "duration": 1262,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-24T17:31:13.195Z",
+                      "startTime": "2026-11-29T16:20:57.265Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -1476,7 +2576,7 @@
               ],
               "id": "e30b85a79d31789685fe-8015ce2430b40c0106aa",
               "file": "usability/usability.spec.ts",
-              "line": 155,
+              "line": 170,
               "column": 3
             }
           ]
@@ -1514,12 +2614,12 @@
                       "workerIndex": 2,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 5783,
+                      "duration": 1280,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-24T17:31:30.521Z",
+                      "startTime": "2026-11-29T16:20:58.840Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -1550,12 +2650,12 @@
                       "workerIndex": 2,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 6607,
+                      "duration": 1244,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-24T17:31:37.716Z",
+                      "startTime": "2026-11-29T16:21:00.189Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -1587,12 +2687,12 @@
                       "workerIndex": 2,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 2782,
+                      "duration": 176,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-24T17:31:44.400Z",
+                      "startTime": "2026-11-29T16:21:01.441Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -1624,12 +2724,12 @@
                       "workerIndex": 2,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 9118,
+                      "duration": 1686,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-24T17:31:47.228Z",
+                      "startTime": "2026-11-29T16:21:01.621Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -1661,12 +2761,12 @@
                       "workerIndex": 2,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 3422,
+                      "duration": 293,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-24T17:31:56.389Z",
+                      "startTime": "2026-11-29T16:21:03.313Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -1697,12 +2797,12 @@
                       "workerIndex": 2,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 2846,
+                      "duration": 269,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-24T17:31:59.871Z",
+                      "startTime": "2026-11-29T16:21:03.613Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -1733,12 +2833,12 @@
                       "workerIndex": 2,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 1875,
+                      "duration": 174,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-24T17:32:02.754Z",
+                      "startTime": "2026-11-29T16:21:03.887Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -1770,12 +2870,12 @@
                       "workerIndex": 2,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 2379,
+                      "duration": 259,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-24T17:32:04.710Z",
+                      "startTime": "2026-11-29T16:21:04.070Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -1806,12 +2906,12 @@
                       "workerIndex": 2,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 2289,
+                      "duration": 234,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-24T17:32:07.155Z",
+                      "startTime": "2026-11-29T16:21:04.333Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -1842,12 +2942,12 @@
                       "workerIndex": 2,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 1203,
+                      "duration": 111,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-24T17:32:09.567Z",
+                      "startTime": "2026-11-29T16:21:04.571Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -1878,12 +2978,12 @@
                       "workerIndex": 2,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 3752,
+                      "duration": 1212,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-24T17:32:10.819Z",
+                      "startTime": "2026-11-29T16:21:04.688Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -1914,12 +3014,12 @@
                       "workerIndex": 2,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 219,
+                      "duration": 6,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-24T17:32:14.607Z",
+                      "startTime": "2026-11-29T16:21:05.905Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -1950,12 +3050,12 @@
                       "workerIndex": 2,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 6798,
+                      "duration": 1306,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-24T17:32:14.862Z",
+                      "startTime": "2026-11-29T16:21:05.915Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -2001,12 +3101,12 @@
                       "workerIndex": 2,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 8914,
+                      "duration": 2915,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-24T17:32:21.759Z",
+                      "startTime": "2026-11-29T16:21:07.232Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -2035,12 +3135,12 @@
                       "workerIndex": 2,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 1504,
+                      "duration": 126,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-24T17:32:30.716Z",
+                      "startTime": "2026-11-29T16:21:10.152Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -2060,9 +3160,9 @@
   ],
   "errors": [],
   "stats": {
-    "startTime": "2026-11-24T17:25:05.644Z",
-    "duration": 453344.553,
-    "expected": 44,
+    "startTime": "2026-11-29T16:18:46.378Z",
+    "duration": 144495.192,
+    "expected": 71,
     "skipped": 0,
     "unexpected": 0,
     "flaky": 0

@@ -23,6 +23,33 @@ UC-03-A1 alternative: cancel approved leave; days return,BR3 FR-11,pass,expected
 UC-03-A2 alternative: "Keep it" leaves the request unchanged,FR-11,pass,expected
 UC-03-E1 exception: leave that already started,BR3 FR-11,pass,expected
 UC-03-E2 exception: a rejected request cannot be cancelled,BR3 FR-11,pass,expected
+UC-04-M1 main: dashboard cards match the stored balances,FR-06,pass,expected
+UC-04-A1 alternative: the My leave strip shows the same balances,FR-06,pass,expected
+UC-04-A2 alternative: an approval this year lowers the balance shown,BR1 FR-06 FR-07,pass,expected
+UC-04-A3 alternative: an approval next year leaves this year unchanged,FR-06 FR-07,pass,expected
+UC-04-E1 exception: a token the server no longer accepts,FR-12,pass,expected
+UC-04-E2 exception: the dashboard fails to load; then Try again,FR-06,pass,expected
+UC-04-E3 exception: another employee's balance is refused,FR-12,pass,expected
+UC-05-M1 main: every active employee with their stored balances,FR-06,pass,expected
+UC-05-A1 alternative: search by name,FR-06,pass,expected
+UC-05-A2 alternative: filter by department; then all departments,FR-06,pass,expected
+UC-05-A3 alternative: a new request raises the pending count,FR-01 FR-06,pass,expected
+UC-05-E1 exception: no one matches; then Clear filters,FR-06,pass,expected
+UC-05-E2 exception: the directory fails to load; then Try again,FR-06,pass,expected
+UC-05-E3 known defect: an employee without a department under "Unassigned",FR-06,pass,expected
+UC-06-M1 main: the summary matches the stored figures,FR-10,pass,expected
+UC-06-A1 alternative: a new request raises the pending count,FR-01 FR-10,pass,expected
+UC-06-A2 alternative: an approval this year adds to approved days,FR-07 FR-10,pass,expected
+UC-06-A3 alternative: Open queue goes to the approval queue,FR-10,pass,expected
+UC-06-E1 exception: the dashboard fails to load; then Try again,FR-10,pass,expected
+UC-06-E2 exception: nothing pending shows the empty state,FR-10,pass,expected
+UC-06-E3 exception: an employee gets the employee dashboard,FR-10 FR-12,pass,expected
+UC-07-M1 main: register with every field,BR1 FR-06 FR-12,pass,expected
+UC-07-A1 alternative: optional fields left empty,FR-06 FR-12,pass,expected
+UC-07-A2 alternative: start from the sign-in page,FR-12,pass,expected
+UC-07-E1 exception: client-side field errors,FR-12,pass,expected
+UC-07-E2 exception: the email is already registered,FR-12,pass,expected
+UC-07-E3 exception: the same email in capitals,FR-12,pass,expected
 U-01 apply task: rejected value; correction; success,BR1 FR-01 FR-05,pass,expected
 U-02 review task: admin approves and sees the confirmation,FR-07,pass,expected
 U-03 keyboard: tab order through the apply form; submit with Enter,FR-01,pass,expected

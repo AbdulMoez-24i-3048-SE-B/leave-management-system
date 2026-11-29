@@ -20,7 +20,7 @@
   {
     "id": "AC-03",
     "role": "employee",
-    "action": "POST /api/leave-requests/52/review {approve} on own request",
+    "action": "POST /api/leave-requests/57/review {approve} on own request",
     "expected": "403, request stays pending",
     "observed": "403 \"Admin access is required.\", request still pending",
     "evidence": "tests/team/e2e/reports/access/evidence/AC-03.json",
@@ -38,7 +38,7 @@
   {
     "id": "AC-05",
     "role": "admin",
-    "action": "POST /api/leave-requests/54/review {approve} on the admin's own request",
+    "action": "POST /api/leave-requests/59/review {approve} on the admin's own request",
     "expected": "403, request stays pending",
     "observed": "403 \"You cannot review your own leave request.\", request still pending",
     "evidence": "tests/team/e2e/reports/access/evidence/AC-05.json",
@@ -47,7 +47,7 @@
   {
     "id": "AC-06",
     "role": "employee",
-    "action": "GET /api/leave-requests/55 (belongs to another employee)",
+    "action": "GET /api/leave-requests/60 (belongs to another employee)",
     "expected": "404 and no data from the request",
     "observed": "404 \"Leave request not found.\"",
     "evidence": "tests/team/e2e/reports/access/evidence/AC-06.json",
@@ -56,7 +56,7 @@
   {
     "id": "AC-07",
     "role": "employee",
-    "action": "POST /api/leave-requests/56/cancel on own pending request",
+    "action": "POST /api/leave-requests/61/cancel on own pending request",
     "expected": "200, status cancelled",
     "observed": "200, status cancelled",
     "evidence": "tests/team/e2e/reports/access/evidence/AC-07.json",
@@ -65,7 +65,7 @@
   {
     "id": "AC-08",
     "role": "employee",
-    "action": "POST /api/leave-requests/57/cancel on another employee's request",
+    "action": "POST /api/leave-requests/62/cancel on another employee's request",
     "expected": "403, request stays pending",
     "observed": "403 \"Only the employee who applied can cancel this request.\", request still pending",
     "evidence": "tests/team/e2e/reports/access/evidence/AC-08.json",

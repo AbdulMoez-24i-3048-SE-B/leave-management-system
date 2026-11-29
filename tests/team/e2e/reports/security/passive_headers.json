@@ -1,7 +1,7 @@
 {
   "checked": {
     "documents": 3,
-    "api": 8
+    "api": 16
   },
   "ui": {
     "content-security-policy": "missing",
@@ -20,7 +20,7 @@
   "setCookie": 0,
   "serverHeaders": [
     "ESF",
-    "Werkzeug/3.1.9 Python/3.12.10",
+    "Werkzeug/3.1.9 Python/3.14.7",
     "sffe"
   ],
   "localStorageKeys": [
