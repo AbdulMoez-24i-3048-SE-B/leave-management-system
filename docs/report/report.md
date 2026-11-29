@@ -9,7 +9,7 @@
 | Repository | <https://github.com/AbdulMoez-24i-3048-SE-B/leave-management-system> |
 | Upstream | <https://github.com/Vardhan32/leave-management-system> (MIT) |
 | Baseline commit | `b002faa4b46ba2090489c200c61787551591c70d` (tag `baseline`) |
-| Report built from | commit `c648ce7` |
+| Report built from | commit `28cf979` |
 
 ## Area ownership
 
@@ -422,7 +422,7 @@ recorded Playwright run (`tests/team/e2e/reports/e2e_traceability.csv`).
 
 **Requirements coverage: 16 of 16 (100 %).**
 
-Browser tests in the specs that have no result in the last recorded run: UC-04-M1, UC-04-A1, UC-04-A2, UC-04-A3, UC-04-E1, UC-04-E2, UC-04-E3, UC-05-M1, UC-05-A1, UC-05-A2, UC-05-A3, UC-05-E1, UC-05-E2, UC-05-E3, UC-06-M1, UC-06-A1, UC-06-A2, UC-06-A3, UC-06-E1, UC-06-E2, UC-06-E3, UC-07-M1, UC-07-A1, UC-07-A2, UC-07-E1, UC-07-E2, UC-07-E3.
+Browser tests in the specs that have no result in the last recorded run: none.
 Run `npm test` in `tests/team/e2e`, then `node scripts/render-reports.mjs`, then this script again.
 
 *Source: `docs/team/area3_traceability.md`*
@@ -2391,12 +2391,12 @@ which the tests in `tests/team/e2e/specs/security/access-control.spec.ts` write 
 | --- | --- | --- | --- | --- | --- | --- |
 | AC-01 | employee | open /approvals in the browser | denied (redirect to /) | URL is /, no Approvals link in the menu | pass | `tests/team/e2e/reports/access/evidence/AC-01.png` |
 | AC-02 | employee | open /team in the browser | denied (redirect to /) | URL is / | pass | `tests/team/e2e/reports/access/evidence/AC-02.png` |
-| AC-03 | employee | POST /api/leave-requests/52/review {approve} on own request | 403, request stays pending | 403 "Admin access is required.", request still pending | pass | `tests/team/e2e/reports/access/evidence/AC-03.json` |
+| AC-03 | employee | POST /api/leave-requests/57/review {approve} on own request | 403, request stays pending | 403 "Admin access is required.", request still pending | pass | `tests/team/e2e/reports/access/evidence/AC-03.json` |
 | AC-04 | admin | approve a pending request of another employee in the Approvals screen | allowed, status becomes approved | status is approved | pass | `tests/team/e2e/reports/access/evidence/AC-04.png` |
-| AC-05 | admin | POST /api/leave-requests/54/review {approve} on the admin's own request | 403, request stays pending | 403 "You cannot review your own leave request.", request still pending | pass | `tests/team/e2e/reports/access/evidence/AC-05.json` |
-| AC-06 | employee | GET /api/leave-requests/55 (belongs to another employee) | 404 and no data from the request | 404 "Leave request not found." | pass | `tests/team/e2e/reports/access/evidence/AC-06.json` |
-| AC-07 | employee | POST /api/leave-requests/56/cancel on own pending request | 200, status cancelled | 200, status cancelled | pass | `tests/team/e2e/reports/access/evidence/AC-07.json` |
-| AC-08 | employee | POST /api/leave-requests/57/cancel on another employee's request | 403, request stays pending | 403 "Only the employee who applied can cancel this request.", request still pending | pass | `tests/team/e2e/reports/access/evidence/AC-08.json` |
+| AC-05 | admin | POST /api/leave-requests/59/review {approve} on the admin's own request | 403, request stays pending | 403 "You cannot review your own leave request.", request still pending | pass | `tests/team/e2e/reports/access/evidence/AC-05.json` |
+| AC-06 | employee | GET /api/leave-requests/60 (belongs to another employee) | 404 and no data from the request | 404 "Leave request not found." | pass | `tests/team/e2e/reports/access/evidence/AC-06.json` |
+| AC-07 | employee | POST /api/leave-requests/61/cancel on own pending request | 200, status cancelled | 200, status cancelled | pass | `tests/team/e2e/reports/access/evidence/AC-07.json` |
+| AC-08 | employee | POST /api/leave-requests/62/cancel on another employee's request | 403, request stays pending | 403 "Only the employee who applied can cancel this request.", request still pending | pass | `tests/team/e2e/reports/access/evidence/AC-08.json` |
 | AC-09 | employee | GET /api/leave-balances?user_id=3 (another employee) | 403 | 403 "You can only view your own leave balances." | pass | `tests/team/e2e/reports/access/evidence/AC-09.json` |
 | AC-10 | employee | GET /api/team (admin directory) | 403 | 403 "Admin access is required." | pass | `tests/team/e2e/reports/access/evidence/AC-10.json` |
 | AC-11 | anonymous | open /leave without signing in | denied (redirect to /login) | URL is /login | pass | `tests/team/e2e/reports/access/evidence/AC-11.png` |
@@ -2892,7 +2892,7 @@ the point of view of the test team, in the local test environment.
 | Area 3: usability, accessibility fix and rescan | Done 27 Nov | `docs/team/accessibility.md`, `accessibility_before_after.md` |
 | Area 3: security, performance, recovery | Done 27 Nov | `docs/team/security.md`, `performance.md`, `tests/team/recovery/` |
 | Merge all areas into `main` | Done 29 Nov (PR #2, PR #3) | GitHub |
-| Use cases for Shahzad and Moez | Written 29 Nov (UC-04..UC-07); UC-04..UC-07 automated, **not yet run** on a member's machine | `docs/team/use_cases/`, `docs/team/traceability.md` |
+| Use cases for Shahzad and Moez | Written and automated 29 Nov (UC-04..UC-07); run 8: 71 of 71 browser tests passed | `docs/team/use_cases/`, `docs/team/traceability.md` |
 | CI gates (no escape hatches, coverage, all suites, SonarCloud) | Done 29 Nov, SonarCloud token still to configure | `.github/workflows/ci.yml` |
 | Shared documents | Done 29 Nov | `docs/team/` |
 
@@ -2904,9 +2904,10 @@ the point of view of the test team, in the local test environment.
   (unit 43 passed). Risk R-16 occurred.
 - UC-04/UC-05 were first written against an assumed API shape (`employees` instead of
   `items`) and a dropdown that the UI does not have; they were rewritten.
-- The browser tests for UC-04..UC-07 could not be run in time on the machine used for the
-  merge; they compile (`playwright test --list`, 51 use-case tests) but have no recorded
-  result yet.
+- The browser tests for UC-04..UC-07 were first run on 29 Nov. Run 6 (75 of 77) and run 7
+  (70 of 71) each failed an older test for a reason in the test, not the application:
+  UC-01-E5 used "yesterday", which was a Saturday, and U-03 could not type dates on this
+  machine's date input. Both were corrected; run 8 passed 71 of 71.
 
 ### Control actions
 
@@ -2914,8 +2915,8 @@ the point of view of the test team, in the local test environment.
   red PR cannot be merged again (Shahzad).
 - Every browser test result in the traceability matrix now comes from a recorded run only;
   hand-written "pass" rows were removed.
-- The final Playwright run, `render-reports.mjs` and `build_traceability.py` are the last
-  steps before packaging.
+- Every recorded run is kept in `tests/team/e2e/reports/logs/` (runs 6, 7 and 8 on 29 Nov),
+  so the corrections to UC-01-E5 and U-03 can be traced.
 
 ### GQM metrics (definitions in `gqm.md`)
 
@@ -2946,8 +2947,8 @@ the point of view of the test team, in the local test environment.
 | API and integration | `tests/team/api/` | 251 tests, 1427 API calls | 245 passed, 6 xfailed (WK-01..WK-06, all as expected); API coverage 100 % on all 8 criteria | 29 Nov |
 | Recovery | `tests/team/recovery/` | 4 tests | 4 passed | 29 Nov |
 | Security (pytest) | `tests/team/security/` | 4 tests | 3 passed, 1 xfailed (WK-08) | 29 Nov |
-| Browser: use cases UC-01..UC-03, usability, accessibility, security | `tests/team/e2e/` | 44 tests | 44 passed (UC-01-D1, UC-02-D1 as expected failures) | 27 Nov, `reports/logs/run5_final_...txt` |
-| Browser: use cases UC-04..UC-07 | `tests/team/e2e/specs/use-cases/uc04..uc07` | 27 tests | **not run yet** (compile and list only) | - |
+| Browser: use cases UC-01..UC-07, usability, security | `tests/team/e2e/` (projects use-cases, usability, security) | 71 tests | 71 passed (UC-01-D1, UC-02-D1 and UC-05-E3 are expected failures that document DEF-A3-01 and WK-13) | 29 Nov, run 8, `reports/logs/run8_final.txt` |
+| Browser: accessibility scans | `tests/team/e2e/specs/accessibility/` | 6 scans | all ran; findings in chapter on accessibility | 27 Nov, `reports/logs/axe_before.txt`, `axe_after.txt` |
 | Accessibility scans | axe-core, Lighthouse | 6 screens before / after | My leave: axe 6 → 0 elements; Lighthouse accessibility 96 → 100 on three screens | 27 Nov |
 | Security scans | ZAP passive, pip-audit, npm audit | 37 URLs; 57 Python packages; npm tree | 0 High / 9 Medium / 63 Low ZAP alerts; 0 Python vulnerabilities; 2 moderate npm advisories | 27 Nov |
 | Performance | k6, 1 and 5 users, 2 runs each | 4 runs ≥ 60 s steady | see EC-3 | 27 Nov |
@@ -2966,7 +2967,7 @@ the point of view of the test team, in the local test environment.
 | Deviation | Effect | Handling |
 | --- | --- | --- |
 | PR #1 (meant to stay blocked) was merged into `main` on 29 Nov | `main` red, boundary tests missing | Reverted the same day; suites rerun; branch protection to be enabled |
-| UC-04..UC-07 written on the last day | No recorded browser result for 27 tests | Listed as not run; must be run before the viva |
+| UC-04..UC-07 written on the last day, run on 29 Nov | Runs 6 and 7 failed two older tests (UC-01-E5 on a Sunday, U-03 with this machine's date format) | Both tests corrected (commits `2ebccd0`, `186b4b3`); run 8: 71 of 71 passed; runs 6 and 7 logs kept |
 | SonarCloud step added to CI without the organisation key and token | CI quality gate cannot complete until configured | Open action for Area 1 |
 | Performance run vus1_run1 on a busy host | p95 994 ms against 500 ms | Disclosed in `performance.md`; second run 242 ms |
 
@@ -2980,7 +2981,7 @@ the point of view of the test team, in the local test environment.
 | - | Supporting: statement and branch coverage of `services.py` | 100 % | 100 % | Met |
 | - | Supporting: mutation score | 100 % | 100 % (81 / 81, plus 4 / 4 custom) | Met |
 | - | Supporting: requirements coverage | 100 % | 16 / 16 | Met |
-| - | Supporting: every browser flow passing in the last recorded run | all | 50 of 77 have a result (44 in run5 + 6 axe scans), all passing | Not met (27 not run) |
+| - | Supporting: every browser flow passing in the last recorded run | all | 71 of 71 in run 8, plus the 6 accessibility scans | Met |
 
 ### 5. Open defects
 
@@ -3002,7 +3003,7 @@ WK-10, DEF-A3-01, SEC-02, SEC-04, SEC-05, A11Y-01 (partly fixed). None Critical.
 | R-09 Slow create | Medium | Medium | One run over the limit; cause points to host load, not proven. |
 | R-10 Inaccessible dialogs | High | Low | Focus management fixed and guarded by tests; remaining contrast and announcement issues Minor. |
 | R-11 Invalid input accepted | Medium | Low | Every field partitioned and bounded; remaining findings are Minor/Trivial. |
-| R-12 Screen differs from records | Medium | Medium | DEF-A3-01 and WK-13 open; UC-04..UC-07 read-backs not yet run. |
+| R-12 Screen differs from records | Medium | Medium | DEF-A3-01 and WK-13 open (both confirmed by expected-failure tests in run 8); every other screen figure matched the API read-back in UC-04..UC-07. |
 
 ### 7. Recommendation: **HOLD**
 
@@ -3016,7 +3017,7 @@ Conditions to change the decision to **release**:
    the expected-failure marks from their tests and see them pass in CI.
 2. Fix WK-05 (one join), so R-05 drops to Low.
 3. Rerun the 1-user k6 workload twice on an idle machine; both runs within 500 ms.
-4. Run the full Playwright suite, including UC-04..UC-07, with every flow passing.
+4. Keep the full Playwright suite passing after the fixes (it passed in run 8, 71 of 71).
 
 
 # AI-use record
@@ -3114,6 +3115,8 @@ can explain it.
 | 9 | 29 Nov | New finding WK-13 | `docs/team/defects.md`, UC-05-E3 | `GET /api/team` lists "Unassigned" while the UI filter compares the label with an empty department (code read in `TeamPage.jsx`) | |
 | 10 | 29 Nov | Shared documents | `docs/team/scope.md`, `test_plan.md`, `risk_register.md`, `estimation.md`, `defects.md`, `progress/`, `completion_report.md`, `traceability.md` | Figures copied from the saved tool output and from runs made in this session; traceability generated by `tests/team/scripts/build_traceability.py` | |
 | 11 | 29 Nov | Risk ids in the area reports | `R-?` replaced in `endpoint_weaknesses.md`, `github_issues.md`, `defects_area3.md` | `grep "R-?"` finds none | |
+| 12 | 29 Nov | Diagnosed browser runs 6 and 7 | `uc01-apply-leave.spec.ts` (last past weekday), `usability.spec.ts` (date order and fallback), `support/dates.ts` | Read the Playwright error context of each failure; run 8 on Moez's machine: 71 of 71 passed | |
+| 13 | 29 Nov | Final report layout | `tests/team/scripts/build_report.py`, `render_report.py`, `make_report_figures.py`; the PDF | Rendered and checked page by page (title page, contents, captions, page numbers) | |
 
 
 # Evidence
