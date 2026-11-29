@@ -1,4 +1,4 @@
-"""White-box unit tests for backend/app/services.py — Area 1.
+"""White-box unit tests for backend/app/services.py.
 
 Targets 100 % statement + branch coverage of all seven functions:
   ensure_leave_types, working_days, balance_for, balances_for,
@@ -9,8 +9,6 @@ Covers the four business rules:
   BR-2  Date validation (end >= start, same year, no past dates)
   BR-3  Overlap detection
   BR-4  Working days only (Mon–Fri)
-
-43 tests | 100% statement + branch coverage | 100% mutation score
 """
 from datetime import date, timedelta
 from unittest.mock import patch
@@ -262,7 +260,9 @@ class TestValidateLeaveWindow:
         days, bal, errors = validate_leave_window(
             employee, casual_type, start, end, start.year
         )
-        assert errors == {}, "Intentionally wrong: expecting no errors when end < start"
+        assert errors["end_date"] == "End date cannot be before the start date."
+        assert days == 0
+        assert bal is None
 
     # ── BR-2: cross-year span ──
     def test_cross_year_rejected(self, app, employee, casual_type):
@@ -334,6 +334,22 @@ class TestValidateLeaveWindow:
             f"Only {ret_bal.remaining_days} day(s) of {casual_type.name} "
             f"remain for 2026."
         )
+
+    # ── BR-1: boundary — remaining_days == days is accepted ──
+    def test_exact_balance_is_accepted(self, app, employee, casual_type):
+        """When remaining == requested days, the request should pass (not fail)."""
+        mon = _future_weekday()
+        fri = mon + timedelta(days=4)
+        bal = balance_for(employee, casual_type, mon.year)
+        bal.allocated_days = 5
+        bal.used_days = 0
+        db.session.commit()
+        days, ret_bal, errors = validate_leave_window(
+            employee, casual_type, mon, fri, mon.year
+        )
+        assert errors == {}
+        assert days == 5
+        assert ret_bal.remaining_days == 5
 
     # ── Happy path ──
     def test_valid_request(self, app, employee, casual_type):
@@ -418,6 +434,19 @@ class TestApproveRequest:
         )
         assert result["leave_type_id"] == expected_msg
         assert lr.status == "pending"
+
+    def test_approval_exact_balance_boundary(self, app, employee, admin, casual_type):
+        """When remaining == requested days, approval should succeed."""
+        bal = balance_for(employee, casual_type, 2026)
+        bal.allocated_days = 1
+        bal.used_days = 0
+        db.session.commit()
+        mon = _future_weekday()
+        lr = _make_request(employee, casual_type, mon, mon, "pending")
+        db.session.commit()
+        result = approve_request(lr, admin, None)
+        assert result is None
+        assert lr.status == "approved"
 
     def test_approval_accumulates_used_days(self, app, employee, admin, casual_type):
         """used_days += days, not used_days = days (must accumulate)."""
