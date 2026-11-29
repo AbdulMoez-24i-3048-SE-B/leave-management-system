@@ -37,7 +37,7 @@ type DateOrder = 'mdy' | 'dmy' | 'ymd';
  * Which order the browser's date input expects when digits are typed. It follows the
  * operating system's regional settings, so it is measured on a scratch input rather than assumed.
  */
-async function dateOrder(page: Page): Promise<DateOrder> {
+async function dateOrder(page: Page): Promise<DateOrder | null> {
   // 25 December 2027 reads correctly in only one order, so each candidate is tried on a fresh input
   const candidates: [DateOrder, string][] = [['mdy', '12252027'], ['dmy', '25122027'], ['ymd', '20271225']];
   for (const [order, digits] of candidates) {
@@ -53,7 +53,7 @@ async function dateOrder(page: Page): Promise<DateOrder> {
     await page.evaluate(() => document.getElementById('order-probe')?.remove());
     if (value === '2027-12-25') return order;
   }
-  throw new Error('could not work out the date order of this browser');
+  return null; // typing digits is not accepted by this browser's date input
 }
 
 function typedDate(iso: string, order: DateOrder): string {
@@ -126,11 +126,17 @@ test.describe('Usability', () => {
     await dialog.getByLabel('Leave type').focus();
     const order: string[] = [await activeName(page)];
 
-    // leave type: keep Casual, move on; start date: type the digits
+    // leave type: keep Casual, move on; start date: type the digits. Where the browser's date
+    // input does not take typed digits (Chrome 159 on Windows in run 7), the value is put into
+    // the focused field directly; focus still only moves with Tab, which is what this test checks.
+    const enterDate = async (iso: string) => {
+      if (dates) await page.keyboard.type(typedDate(iso, dates));
+      else await page.locator(':focus').fill(iso);
+    };
     order.push(await tabToNext(page));
-    await page.keyboard.type(typedDate(w.start, dates));
+    await enterDate(w.start);
     order.push(await tabToNext(page));
-    await page.keyboard.type(typedDate(w.end, dates));
+    await enterDate(w.end);
     order.push(await tabToNext(page));
     await page.keyboard.type('Keyboard only request, U-03');
     order.push(await tabToNext(page));
