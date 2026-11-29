@@ -91,3 +91,4 @@ can explain it.
 | 11 | 29 Nov | Risk ids in the area reports | `R-?` replaced in `endpoint_weaknesses.md`, `github_issues.md`, `defects_area3.md` | `grep "R-?"` finds none | |
 | 12 | 29 Nov | Diagnosed browser runs 6 and 7 | `uc01-apply-leave.spec.ts` (last past weekday), `usability.spec.ts` (date order and fallback), `support/dates.ts` | Read the Playwright error context of each failure; run 8 on Moez's machine: 71 of 71 passed | |
 | 13 | 29 Nov | Final report layout | `tests/team/scripts/build_report.py`, `render_report.py`, `make_report_figures.py`; the PDF | Rendered and checked page by page (title page, contents, captions, page numbers) | |
+| 14 | 29 Nov | Actual effort | `docs/team/estimation.md` actuals reconstructed from chat session dates and commit times | Figures agreed by Moez; Ibrahim's marked as a guess | |
