@@ -9,7 +9,7 @@
 | Area 3: usability, accessibility fix and rescan | Done 27 Nov | `docs/team/accessibility.md`, `accessibility_before_after.md` |
 | Area 3: security, performance, recovery | Done 27 Nov | `docs/team/security.md`, `performance.md`, `tests/team/recovery/` |
 | Merge all areas into `main` | Done 29 Nov (PR #2, PR #3) | GitHub |
-| Use cases for Shahzad and Moez | Written 29 Nov (UC-04..UC-07); UC-04..UC-07 automated, **not yet run** on a member's machine | `docs/team/use_cases/`, `docs/team/traceability.md` |
+| Use cases for Shahzad and Moez | Written and automated 29 Nov (UC-04..UC-07); run 8: 71 of 71 browser tests passed | `docs/team/use_cases/`, `docs/team/traceability.md` |
 | CI gates (no escape hatches, coverage, all suites, SonarCloud) | Done 29 Nov, SonarCloud token still to configure | `.github/workflows/ci.yml` |
 | Shared documents | Done 29 Nov | `docs/team/` |
 
@@ -21,9 +21,10 @@
   (unit 43 passed). Risk R-16 occurred.
 - UC-04/UC-05 were first written against an assumed API shape (`employees` instead of
   `items`) and a dropdown that the UI does not have; they were rewritten.
-- The browser tests for UC-04..UC-07 could not be run in time on the machine used for the
-  merge; they compile (`playwright test --list`, 51 use-case tests) but have no recorded
-  result yet.
+- The browser tests for UC-04..UC-07 were first run on 29 Nov. Run 6 (75 of 77) and run 7
+  (70 of 71) each failed an older test for a reason in the test, not the application:
+  UC-01-E5 used "yesterday", which was a Saturday, and U-03 could not type dates on this
+  machine's date input. Both were corrected; run 8 passed 71 of 71.
 
 ## Control actions
 
@@ -31,8 +32,8 @@
   red PR cannot be merged again (Shahzad).
 - Every browser test result in the traceability matrix now comes from a recorded run only;
   hand-written "pass" rows were removed.
-- The final Playwright run, `render-reports.mjs` and `build_traceability.py` are the last
-  steps before packaging.
+- Every recorded run is kept in `tests/team/e2e/reports/logs/` (runs 6, 7 and 8 on 29 Nov),
+  so the corrections to UC-01-E5 and U-03 can be traced.
 
 ## GQM metrics (definitions in `gqm.md`)
 

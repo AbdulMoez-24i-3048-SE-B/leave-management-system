@@ -26,5 +26,5 @@ recorded Playwright run (`tests/team/e2e/reports/e2e_traceability.csv`).
 
 **Requirements coverage: 16 of 16 (100 %).**
 
-Browser tests in the specs that have no result in the last recorded run: UC-04-M1, UC-04-A1, UC-04-A2, UC-04-A3, UC-04-E1, UC-04-E2, UC-04-E3, UC-05-M1, UC-05-A1, UC-05-A2, UC-05-A3, UC-05-E1, UC-05-E2, UC-05-E3, UC-06-M1, UC-06-A1, UC-06-A2, UC-06-A3, UC-06-E1, UC-06-E2, UC-06-E3, UC-07-M1, UC-07-A1, UC-07-A2, UC-07-E1, UC-07-E2, UC-07-E3.
+Browser tests in the specs that have no result in the last recorded run: none.
 Run `npm test` in `tests/team/e2e`, then `node scripts/render-reports.mjs`, then this script again.

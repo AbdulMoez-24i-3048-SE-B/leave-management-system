@@ -14,8 +14,8 @@
 | API and integration | `tests/team/api/` | 251 tests, 1427 API calls | 245 passed, 6 xfailed (WK-01..WK-06, all as expected); API coverage 100 % on all 8 criteria | 29 Nov |
 | Recovery | `tests/team/recovery/` | 4 tests | 4 passed | 29 Nov |
 | Security (pytest) | `tests/team/security/` | 4 tests | 3 passed, 1 xfailed (WK-08) | 29 Nov |
-| Browser: use cases UC-01..UC-03, usability, accessibility, security | `tests/team/e2e/` | 44 tests | 44 passed (UC-01-D1, UC-02-D1 as expected failures) | 27 Nov, `reports/logs/run5_final_...txt` |
-| Browser: use cases UC-04..UC-07 | `tests/team/e2e/specs/use-cases/uc04..uc07` | 27 tests | **not run yet** (compile and list only) | - |
+| Browser: use cases UC-01..UC-07, usability, security | `tests/team/e2e/` (projects use-cases, usability, security) | 71 tests | 71 passed (UC-01-D1, UC-02-D1 and UC-05-E3 are expected failures that document DEF-A3-01 and WK-13) | 29 Nov, run 8, `reports/logs/run8_final.txt` |
+| Browser: accessibility scans | `tests/team/e2e/specs/accessibility/` | 6 scans | all ran; findings in chapter on accessibility | 27 Nov, `reports/logs/axe_before.txt`, `axe_after.txt` |
 | Accessibility scans | axe-core, Lighthouse | 6 screens before / after | My leave: axe 6 → 0 elements; Lighthouse accessibility 96 → 100 on three screens | 27 Nov |
 | Security scans | ZAP passive, pip-audit, npm audit | 37 URLs; 57 Python packages; npm tree | 0 High / 9 Medium / 63 Low ZAP alerts; 0 Python vulnerabilities; 2 moderate npm advisories | 27 Nov |
 | Performance | k6, 1 and 5 users, 2 runs each | 4 runs ≥ 60 s steady | see EC-3 | 27 Nov |
@@ -34,7 +34,7 @@
 | Deviation | Effect | Handling |
 | --- | --- | --- |
 | PR #1 (meant to stay blocked) was merged into `main` on 29 Nov | `main` red, boundary tests missing | Reverted the same day; suites rerun; branch protection to be enabled |
-| UC-04..UC-07 written on the last day | No recorded browser result for 27 tests | Listed as not run; must be run before the viva |
+| UC-04..UC-07 written on the last day, run on 29 Nov | Runs 6 and 7 failed two older tests (UC-01-E5 on a Sunday, U-03 with this machine's date format) | Both tests corrected (commits `2ebccd0`, `186b4b3`); run 8: 71 of 71 passed; runs 6 and 7 logs kept |
 | SonarCloud step added to CI without the organisation key and token | CI quality gate cannot complete until configured | Open action for Area 1 |
 | Performance run vus1_run1 on a busy host | p95 994 ms against 500 ms | Disclosed in `performance.md`; second run 242 ms |
 
@@ -48,7 +48,7 @@
 | - | Supporting: statement and branch coverage of `services.py` | 100 % | 100 % | Met |
 | - | Supporting: mutation score | 100 % | 100 % (81 / 81, plus 4 / 4 custom) | Met |
 | - | Supporting: requirements coverage | 100 % | 16 / 16 | Met |
-| - | Supporting: every browser flow passing in the last recorded run | all | 50 of 77 have a result (44 in run5 + 6 axe scans), all passing | Not met (27 not run) |
+| - | Supporting: every browser flow passing in the last recorded run | all | 71 of 71 in run 8, plus the 6 accessibility scans | Met |
 
 ## 5. Open defects
 
@@ -70,7 +70,7 @@ WK-10, DEF-A3-01, SEC-02, SEC-04, SEC-05, A11Y-01 (partly fixed). None Critical.
 | R-09 Slow create | Medium | Medium | One run over the limit; cause points to host load, not proven. |
 | R-10 Inaccessible dialogs | High | Low | Focus management fixed and guarded by tests; remaining contrast and announcement issues Minor. |
 | R-11 Invalid input accepted | Medium | Low | Every field partitioned and bounded; remaining findings are Minor/Trivial. |
-| R-12 Screen differs from records | Medium | Medium | DEF-A3-01 and WK-13 open; UC-04..UC-07 read-backs not yet run. |
+| R-12 Screen differs from records | Medium | Medium | DEF-A3-01 and WK-13 open (both confirmed by expected-failure tests in run 8); every other screen figure matched the API read-back in UC-04..UC-07. |
 
 ## 7. Recommendation: **HOLD**
 
@@ -84,4 +84,4 @@ Conditions to change the decision to **release**:
    the expected-failure marks from their tests and see them pass in CI.
 2. Fix WK-05 (one join), so R-05 drops to Low.
 3. Rerun the 1-user k6 workload twice on an idle machine; both runs within 500 ms.
-4. Run the full Playwright suite, including UC-04..UC-07, with every flow passing.
+4. Keep the full Playwright suite passing after the fixes (it passed in run 8, 71 of 71).
