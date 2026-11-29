@@ -16,3 +16,6 @@ dist/
 
 .DS_Store
 Thumbs.db
+
+# final submission files (built outside the repository history)
+deliverables/

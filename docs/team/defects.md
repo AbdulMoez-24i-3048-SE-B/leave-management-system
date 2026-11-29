@@ -71,22 +71,7 @@ cancelled." The request is still pending. Test: `test_wk04_pending_request_start
 
 Fishbone (causes by category)
 
-```mermaid
-flowchart LR
-    P[People] --> E((WK-04: pending request<br/>starting today<br/>cannot be cancelled))
-    PR[Process] --> E
-    C[Code] --> E
-    T[Tools] --> E
-    R[Requirements] --> E
-    EN[Environment] --> E
-    P --- p1[rule owner unclear between service and route]
-    PR --- pr1[no review of rules against README]
-    C --- c1["cancel: start_date <= today for every status"]
-    C --- c2["create: only start < today rejected"]
-    T --- t1[no BVA generator upstream]
-    R --- r1["'already started' never defined"]
-    EN --- en1[tests depend on the run date; upstream used fixed future dates]
-```
+![Fishbone for WK-04](../report/fishbone-wk04.png)
 
 - Corrective action: apply the date check to approved requests only
   (`if leave_request.status == "approved" and leave_request.start_date <= date.today()`),
@@ -111,21 +96,7 @@ Test: `test_wk05_admin_can_combine_department_and_search` (xfail).
 
 Fishbone
 
-```mermaid
-flowchart LR
-    P[People] --> E((WK-05: admin list<br/>500 with department + q))
-    PR[Process] --> E
-    C[Code] --> E
-    T[Tools] --> E
-    R[Requirements] --> E
-    EN[Environment] --> E
-    P --- p1[filters added one at a time]
-    PR --- pr1[no test for parameter combinations]
-    C --- c1["two query.join(User) calls"]
-    T --- t1["SQLite reports it; MySQL may report it differently"]
-    R --- r1[query parameters not specified upstream]
-    EN --- en1[UI sends one filter at a time, so it never showed]
-```
+![Fishbone for WK-05](../report/fishbone-wk05.png)
 
 - Corrective action: join `User` once when either `department` or `q` needs it (a flag
   set before the two filters), then remove the `xfail` mark from `test_wk05_...`.
@@ -152,14 +123,9 @@ usability = A11Y-01..A11Y-06, WK-13; Input validation = WK-02, WK-03, WK-07, WK-
 WK-12; Business rule = WK-04, WK-06, WK-11, DEF-A3-01; Data integrity = WK-01, WK-10;
 Reliability = WK-05; Performance = PERF-01.
 
-```mermaid
-xychart-beta
-    title "Findings by category (bars) and cumulative % (line)"
-    x-axis ["Security", "A11y/usability", "Input valid.", "Business rule", "Data integrity", "Reliability", "Performance"]
-    y-axis "Findings / cumulative %" 0 --> 100
-    bar [9, 7, 5, 4, 2, 1, 1]
-    line [31, 55, 72, 86, 93, 97, 100]
-```
+![Pareto of findings by category](../report/pareto.png)
+
+The chart is drawn by `tests/team/scripts/make_report_figures.py` from the table above.
 
 Reading: three categories (security, accessibility/usability, input validation) hold 72 %
 of the findings. Most security findings are configuration (headers, secret, rate limit)
