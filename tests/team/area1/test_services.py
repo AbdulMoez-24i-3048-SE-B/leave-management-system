@@ -62,6 +62,8 @@ def _make_request(user, leave_type, start, end, status="pending"):
 # ═══════════════════════════════════════════════════════════════
 
 class TestEnsureLeaveTypes:
+    """ensure_leave_types() — FR-06; infrastructure that seeds Casual/Sick/Earned types."""
+
     def test_creates_standard_types_on_first_call(self, app):
         """All three default leave types are created and returned sorted."""
         LeaveType.query.delete()
@@ -86,6 +88,8 @@ class TestEnsureLeaveTypes:
 # ═══════════════════════════════════════════════════════════════
 
 class TestWorkingDays:
+    """working_days() — FR-01, FR-03; working-day count stored on requests and used in date validation."""
+
     def test_single_weekday(self):
         """A single Monday → 1 working day."""
         mon = date(2026, 11, 23)  # Monday
@@ -137,6 +141,8 @@ class TestWorkingDays:
 # ═══════════════════════════════════════════════════════════════
 
 class TestBalanceFor:
+    """balance_for() — BR1, FR-05, FR-06; balance record creation and reads per user/type/year."""
+
     def test_creates_balance_when_none_exists(self, app, employee, casual_type):
         """First call allocates default days."""
         bal = balance_for(employee, casual_type, 2026)
@@ -162,6 +168,8 @@ class TestBalanceFor:
 # ═══════════════════════════════════════════════════════════════
 
 class TestBalancesFor:
+    """balances_for() — BR1, FR-05, FR-06; bulk balance reads for the balances panel."""
+
     def test_returns_balance_for_each_leave_type(self, app, employee):
         """Should return 3 balances (one per leave type)."""
         result = balances_for(employee, 2026)
@@ -179,6 +187,8 @@ class TestBalancesFor:
 # ═══════════════════════════════════════════════════════════════
 
 class TestOverlappingRequest:
+    """overlapping_request() — BR4, FR-04; overlap detection (pending or approved, same employee)."""
+
     def test_no_overlap_when_no_requests_exist(self, app, employee, casual_type):
         mon = _future_weekday()
         assert overlapping_request(employee.id, mon, mon) is None
@@ -243,6 +253,7 @@ class TestOverlappingRequest:
 # ═══════════════════════════════════════════════════════════════
 
 class TestValidateLeaveWindow:
+    """validate_leave_window() — BR1, BR4, FR-02, FR-03, FR-04, FR-05; date + balance + overlap validation gate."""
 
     # ── BR-2: end < start ──
     def test_end_before_start(self, app, employee, casual_type):
@@ -368,6 +379,8 @@ class TestValidateLeaveWindow:
 # ═══════════════════════════════════════════════════════════════
 
 class TestApproveRequest:
+    """approve_request() — BR1, BR2, FR-07, FR-09; approval flow with balance deduction and re-check."""
+
     def test_successful_approval(self, app, employee, admin, casual_type):
         mon = _future_weekday()
         lr = _make_request(employee, casual_type, mon, mon, "pending")
@@ -432,6 +445,8 @@ class TestApproveRequest:
 # ═══════════════════════════════════════════════════════════════
 
 class TestLeaveBalanceRemainingDays:
+    """LeaveBalance.remaining_days — BR1, FR-05, FR-06; remaining_days floors at 0 (never negative)."""
+
     def test_remaining_days_normal(self, app, employee, casual_type):
         bal = balance_for(employee, casual_type, 2026)
         bal.allocated_days = 12

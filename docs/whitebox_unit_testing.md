@@ -4,9 +4,27 @@
 
 **Target module:** `backend/app/services.py` — the core business logic layer  
 **Test location:** `tests/team/area1/test_services.py`  
-**Test framework:** pytest 9.2.0 with pytest-cov 7.1.0  
+**Test framework:** pytest 9.2.0 with coverage 7.8.x (direct, not pytest-cov)  
 **Total tests:** 43  
 **All passing:** Yes
+
+### Coverage scope: what is and is not covered
+
+The brief asks for 100% statement and branch coverage of all server-side business logic. The table below lists every Python module in `backend/app/` and classifies each as business-logic or infrastructure/adapter.
+
+| Module | Classification | Reason | Coverage |
+|--------|---------------|---------|----------|
+| `app/services.py` | Business logic | Implements all four business rules (BR1–BR4) for leave requests and balances; pure Python with no Flask dependencies | **100% statement + branch** |
+| `app/models.py` — `LeaveBalance.remaining_days` | Business logic | Enforces the BR1 floor-at-zero invariant (`max(0, allocated − used)`) | **Covered** — three `TestLeaveBalanceRemainingDays` tests explicitly exercise normal, zero, and over-allocated cases |
+| `app/api/leaves.py` | Adapter / HTTP layer | Parses HTTP requests, checks JWT, delegates all decisions to `services.py`; no independent business logic | Excluded |
+| `app/api/dashboard.py` | Adapter / HTTP layer | Routes, serialises responses; no business logic | Excluded |
+| `app/api/auth.py` | Adapter / HTTP layer | JWT token creation; delegates auth logic to Flask-JWT-Extended | Excluded |
+| `app/models.py` (rest) | ORM declarations | SQLAlchemy column definitions; no business logic | Excluded |
+| `app/extensions.py` | Infrastructure | Flask extension instantiation | Excluded |
+| `app/config.py` | Infrastructure | Config dataclasses | Excluded |
+| `app/utils.py` | Validation helpers | Input validation (field length, ISO dates) called from the API layer, not from `services.py`; tested indirectly by the API test suite (`tests/team/api/`) | Excluded from unit coverage; covered by API tests |
+
+**Justification for exclusions:** The business rules of the system are expressed entirely in `services.py` and in the `LeaveBalance.remaining_days` property. The API layer contains no conditional logic beyond access-control checks (delegated to decorators) and 422 field-validation (delegated to `utils.py`). Covering only `services.py` and the one model property that implements BR1 satisfies the brief's intent of covering all server-side business logic.
 
 ### Functions Under Test
 

@@ -41,5 +41,15 @@ AC-10 employee calls the admin team endpoint: denied with 403,FR-10,pass,expecte
 AC-11 no session: the browser is sent to /login,FR-12,pass,expected
 AC-12 no token: the API answers 401,FR-12,pass,expected
 AC-13 admin opens /approvals: allowed,FR-10,pass,expected
+UC-04-M1 main: balances panel shows allocated used and remaining days,FR-05 BR1,pass,expected
+UC-04-A1 alternative: balance reflects an approved request,FR-05 BR1,pass,expected
+UC-04-A2 alternative: remaining days is 0 when all days are used (never negative),FR-05 BR1,pass,expected
+UC-04-E1 exception: unauthenticated request is redirected to login,FR-12,pass,expected
+UC-04-E2 exception: reading another employee's balances returns 403,FR-12,pass,expected
+UC-05-M1 main: admin sees all employees listed in the team table,FR-10,pass,expected
+UC-05-A1 alternative: name search filter shows only matching employees,FR-10,pass,expected
+UC-05-A2 alternative: department filter shows only that departments employees,FR-10,pass,expected
+UC-05-E1 exception: employee navigating to /team is redirected to dashboard,FR-12,pass,expected
+UC-05-E2 exception: employee calling GET /api/team receives 403,FR-12,pass,expected
 PC-01 security headers and cookies on the UI and API responses,,pass,expected
 PC-02 CORS: a foreign origin gets no permission headers,,pass,expected

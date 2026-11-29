@@ -23,11 +23,33 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
 
-      - name: Run unit tests
+      # Area 1 unit tests with statement + branch coverage gate.
+      # We use `coverage run` directly instead of pytest-cov because pytest-cov
+      # instruments imports at collection time, conflicting with SQLAlchemy's C
+      # extensions (TypeError: 'InternalTraversal') on Linux CI runners.
+      - name: Run Area 1 unit tests (coverage gate >= 100%)
         run: |
-          python -m pytest ../tests/team/area1/test_services.py \
+          coverage run --branch --source=app/services \
+            -m pytest ../tests/team/area1/test_services.py \
             -v --tb=short \
             --junitxml=../tests/team/area1/test_results.xml
+          coverage report --include=app/services.py --fail-under=100
+          coverage xml --include=app/services.py -o ../coverage.xml
+
+      - name: Run API contract and integration tests
+        run: |
+          python -m pytest ../tests/team/api/ \
+            -v --tb=short
+
+      - name: Run recovery tests
+        run: |
+          python -m pytest ../tests/team/recovery/ \
+            -v --tb=short
+
+      - name: Run security unit tests
+        run: |
+          python -m pytest ../tests/team/security/ \
+            -v --tb=short
 
       - name: Run mutation testing (mutmut)
         run: |
@@ -36,17 +58,38 @@ jobs:
             --tests-dir=../tests/team/area1/ \
             --runner="python -m pytest ../tests/team/area1/test_services.py -x -q --no-header --tb=no"
 
+      # Mutation gate: 100% kill rate required (threshold = 0 survivors).
+      # Uses a Python subprocess to capture mutmut results regardless of its
+      # exit code, then explicitly counts survived mutants and fails if any exist.
       - name: Enforce mutation score = 100%
         run: |
-          RESULTS=$(python -m mutmut results 2>&1 || true)
-          echo "$RESULTS"
-          SURVIVED=$(echo "$RESULTS" | grep -c "Survived" || true)
-          echo "Survived mutant lines: $SURVIVED"
-          if [ "$SURVIVED" -gt 1 ]; then
-            echo "::error::Mutation testing failed - surviving mutants detected"
-            exit 1
-          fi
-          echo "All mutants killed - mutation gate passed"
+          python3 -c "
+          import subprocess, sys
+          r = subprocess.run(
+              ['python', '-m', 'mutmut', 'results'],
+              capture_output=True, text=True
+          )
+          output = r.stdout + r.stderr
+          print(output)
+          survived = sum(1 for ln in output.splitlines() if 'Survived' in ln)
+          print(f'Survived mutant count: {survived} (threshold: 0)')
+          if survived > 0:
+              print('::error::Mutation gate failed — surviving mutants detected')
+              sys.exit(1)
+          print('Mutation gate passed: all mutants killed')
+          "
+
+      # SonarCloud quality gate.
+      # Requires the SONAR_TOKEN repository secret and sonar.organization to be
+      # set in sonar-project.properties (or as a -D flag below).
+      # The SONAR_TOKEN is set in GitHub repo Settings > Secrets > Actions.
+      - name: SonarCloud scan
+        uses: SonarSource/sonarqube-scan-action@v5
+        with:
+          projectBaseDir: ${{ github.workspace }}
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
 
   frontend-build:
     runs-on: ubuntu-latest
