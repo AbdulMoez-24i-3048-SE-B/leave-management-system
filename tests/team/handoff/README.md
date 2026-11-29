@@ -7,6 +7,7 @@ One pair of files per part of the project:
 | Area 1: static analysis, white-box unit tests, mutation, CI | `area1-human.md` | `area1-claude.md` |
 | Area 2: API testing and data generation (what is left) | `area2-human.md` | `area2-claude.md` |
 | Area 3: use cases, usability, accessibility, security, performance | `area3-human.md` | `area3-claude.md` |
+| Remaining work for Shahzad (29 Nov) | `shahzad-remaining.md` | — |
 | Shared: test management and final submission | `shared-human.md` | `shared-claude.md` |
 
 **Human files** explain what to do, in what order, and what you will be asked
