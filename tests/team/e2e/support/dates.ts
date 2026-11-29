@@ -56,6 +56,15 @@ export function yesterday(): string {
   return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
 }
 
+/** The most recent weekday before today, so a "past date" test is not stopped by the weekend rule first. */
+export function previousWeekday(): string {
+  const d = new Date();
+  do {
+    d.setDate(d.getDate() - 1);
+  } while (d.getDay() === 0 || d.getDay() === 6);
+  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+}
+
 /** The text the app shows for a range, matching frontend/src/utils/format.js (en-IN). */
 export function uiRange(start: string, end: string): string {
   const fmt = (v: string, opts: Intl.DateTimeFormatOptions) =>

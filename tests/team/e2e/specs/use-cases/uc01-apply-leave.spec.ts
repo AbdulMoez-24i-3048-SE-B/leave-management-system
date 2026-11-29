@@ -1,5 +1,5 @@
 import { test, expect, openApplyDialog, fillApplyForm, submitApplyForm } from '../../support/fixtures';
-import { workWindow, weekendWindow, yesterday } from '../../support/dates';
+import { workWindow, weekendWindow, previousWeekday } from '../../support/dates';
 
 // UC-01 Apply for leave (employee). Flow ids match docs/team/use_cases/UC-01.md.
 // Slots 0-9 are reserved for this file so its dates never meet another test's.
@@ -116,7 +116,7 @@ test.describe('UC-01 Apply for leave', () => {
   });
 
   test('UC-01-E5 exception: start date in the past', { tag: ['@FR-03'] }, async ({ page, api }) => {
-    const past = yesterday();
+    const past = previousWeekday(); // yesterday can fall on a weekend, which the form rejects first
     await openApplyDialog(page);
     await fillApplyForm(page, { type: 'Casual', start: past, end: past, reason: REASON + ' E5' });
     await submitApplyForm(page);

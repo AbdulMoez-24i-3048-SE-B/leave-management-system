@@ -31,27 +31,36 @@ async function tabToNext(page: Page): Promise<string> {
   throw new Error(`focus never left "${start}"`);
 }
 
+type DateOrder = 'mdy' | 'dmy' | 'ymd';
+
 /**
  * Which order the browser's date input expects when digits are typed. It follows the
  * operating system's regional settings, so it is measured on a scratch input rather than assumed.
  */
-async function dateOrder(page: Page): Promise<'mdy' | 'dmy'> {
-  await page.evaluate(() => {
-    const probe = document.createElement('input');
-    probe.type = 'date';
-    probe.id = 'order-probe';
-    document.body.appendChild(probe);
-    probe.focus();
-  });
-  await page.keyboard.type('12252027'); // 25 December 2027 only reads correctly in one order
-  const value = await page.locator('#order-probe').inputValue();
-  await page.evaluate(() => document.getElementById('order-probe')?.remove());
-  return value === '2027-12-25' ? 'mdy' : 'dmy';
+async function dateOrder(page: Page): Promise<DateOrder> {
+  // 25 December 2027 reads correctly in only one order, so each candidate is tried on a fresh input
+  const candidates: [DateOrder, string][] = [['mdy', '12252027'], ['dmy', '25122027'], ['ymd', '20271225']];
+  for (const [order, digits] of candidates) {
+    await page.evaluate(() => {
+      const probe = document.createElement('input');
+      probe.type = 'date';
+      probe.id = 'order-probe';
+      document.body.appendChild(probe);
+      probe.focus();
+    });
+    await page.keyboard.type(digits);
+    const value = await page.locator('#order-probe').inputValue();
+    await page.evaluate(() => document.getElementById('order-probe')?.remove());
+    if (value === '2027-12-25') return order;
+  }
+  throw new Error('could not work out the date order of this browser');
 }
 
-function typedDate(iso: string, order: 'mdy' | 'dmy'): string {
+function typedDate(iso: string, order: DateOrder): string {
   const [y, m, d] = iso.split('-');
-  return order === 'mdy' ? `${m}${d}${y}` : `${d}${m}${y}`;
+  if (order === 'mdy') return `${m}${d}${y}`;
+  if (order === 'dmy') return `${d}${m}${y}`;
+  return `${y}${m}${d}`;
 }
 
 test.describe('Usability', () => {
