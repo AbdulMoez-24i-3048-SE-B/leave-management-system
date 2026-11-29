@@ -145,8 +145,10 @@ def build_body(tmp: Path):
                 tables = figures = 0
             number = ".".join(str(c) for c in counters[:level])
             text = el.get_text(" ", strip=True)
-            text = re.sub(r"^\d+(\.\d+)*\.?\s+", "", text)  # drop numbers the source documents carried
+            text = re.sub(r"^\d+(\.\d+)*\.?\s+(?=[A-Za-z])", "", text)  # drop numbers the source documents carried
             current[level] = text
+            for deeper in range(level + 1, 4):
+                current[deeper] = ""
             el.clear()
             el.append(f"{number}{'.' if level == 1 else ''} {text}")
             if level == 1 and first_h1:
